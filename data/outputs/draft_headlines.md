@@ -35,8 +35,11 @@ Apple Music Individual went up in 20 of 22 countries in the last 12 months (medi
 - 129 archived prices (of 3,252 history rows) are under 80% of the usual price for that plan and country, which is
   typical of promos. They are flagged `suspect_promo=1` in price_history.csv and never used as the base of a change.
 
+- Disney+ US $21.49: confirmed. The saved page says "Disney+ Premium in the United States ... $21.49/month or
+  $214.99/year".
+- TIDAL Australia $6.99: REMOVED. The page shows a bare "$" with no "A$", and an Italy-routed fetch got the same
+  "$6.99", so the currency is not certain. Now listed in not_shown_live.csv as "ambiguous_dollar_sign".
+
 ## Still to check
-- Disney+ US $21.49: read from the "Premium (No Ads) ... $21.49/month or $214.99/year" text; not opened in a browser.
 - Disney+ Canada $16.99: matches 6 archived pages since Dec 2025. Low risk.
-- TIDAL Australia $6.99: ambiguous "$".
 - Netflix 12-month change exists for the US only (1 row).

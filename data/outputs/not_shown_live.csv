@@ -1,0 +1,90 @@
+service_id,iso2,observed_date,source,source_url,reason,raw_path
+netflix,ro,2026-12-05,live,https://help.netflix.com/en/node/24926,geo_mismatch: page currency 'Euro',data\raw\live\2026-12-05\help.netflix.com_ro_3f640e7ff7ac371a.html.gz
+spotify,sg,2026-12-05,live,https://www.spotify.com/sg/premium/,no_local_currency_plan,data\raw\live\2026-12-05\www.spotify.com_sg_b5564fdc6aefb218.html.gz
+spotify,il,2026-12-05,live,https://www.spotify.com/il/premium/,no_local_currency_plan,data\raw\live\2026-12-05\www.spotify.com_il_c100c41711af4e20.html.gz
+deezer,ca,2026-12-05,live,https://www.deezer.com/en/offers,geo_mismatch: identical to US dollar prices,data\raw\live\2026-12-05\www.deezer.com_ca_8afa465f65c1f96c.html.gz
+deezer,ro,2026-12-05,live,https://www.deezer.com/en/offers,no_local_currency_price,data\raw\live\2026-12-05\www.deezer.com_ro_fd81639c82369d35.html.gz
+deezer,in,2026-12-05,live,https://www.deezer.com/en/offers,not_available_in_country,data\raw\live\2026-12-05\www.deezer.com_in_11404a393ad44a13.html.gz
+deezer,kr,2026-12-05,live,https://www.deezer.com/en/offers,not_available_in_country,data\raw\live\2026-12-05\www.deezer.com_kr_29a0688acf38e185.html.gz
+deezer,id,2026-12-05,live,https://www.deezer.com/en/offers,no_local_currency_price,data\raw\live\2026-12-05\www.deezer.com_id_8cdacea4d068488a.html.gz
+deezer,th,2026-12-05,live,https://www.deezer.com/en/offers,no_local_currency_price,data\raw\live\2026-12-05\www.deezer.com_th_108a8f2f7768f55f.html.gz
+deezer,il,2026-12-05,live,https://www.deezer.com/en/offers,no_local_currency_price,data\raw\live\2026-12-05\www.deezer.com_il_f9b2b036902dc5f0.html.gz
+deezer,nz,2026-12-05,live,https://www.deezer.com/en/offers,no_local_currency_price,data\raw\live\2026-12-05\www.deezer.com_nz_52e143bb51083af6.html.gz
+tidal,ca,2026-12-05,live,https://tidal.com/pricing,no_local_currency_price,data\raw\live\2026-12-05\tidal.com_ca_4698a47c053ca734.html.gz
+tidal,mx,2026-12-05,live,https://tidal.com/pricing,fetch_failed_or_not_fetched,
+tidal,ar,2026-12-05,live,https://tidal.com/pricing,fetch_failed_or_not_fetched,
+tidal,cl,2026-12-05,live,https://tidal.com/pricing,fetch_failed_or_not_fetched,
+tidal,co,2026-12-05,live,https://tidal.com/pricing,fetch_failed_or_not_fetched,
+tidal,nl,2026-12-05,live,https://tidal.com/pricing,fetch_failed_or_not_fetched,
+tidal,se,2026-12-05,live,https://tidal.com/pricing,fetch_failed_or_not_fetched,
+tidal,ch,2026-12-05,live,https://tidal.com/pricing,fetch_failed_or_not_fetched,
+tidal,ro,2026-12-05,live,https://tidal.com/pricing,fetch_failed_or_not_fetched,
+tidal,hu,2026-12-05,live,https://tidal.com/pricing,fetch_failed_or_not_fetched,
+tidal,in,2026-12-05,live,https://tidal.com/pricing,no_local_currency_price,data\raw\live\2026-12-05\tidal.com_in_07cabb81b9aa51f2.html.gz
+tidal,jp,2026-12-05,live,https://tidal.com/pricing,no_local_currency_price,data\raw\live\2026-12-05\tidal.com_jp_50fd8d574f240838.html.gz
+tidal,kr,2026-12-05,live,https://tidal.com/pricing,fetch_failed_or_not_fetched,
+tidal,id,2026-12-05,live,https://tidal.com/pricing,fetch_failed_or_not_fetched,
+tidal,sg,2026-12-05,live,https://tidal.com/pricing,fetch_failed_or_not_fetched,
+tidal,th,2026-12-05,live,https://tidal.com/pricing,fetch_failed_or_not_fetched,
+tidal,il,2026-12-05,live,https://tidal.com/pricing,fetch_failed_or_not_fetched,
+tidal,nz,2026-12-05,live,https://tidal.com/pricing,fetch_failed_or_not_fetched,
+applemusic,br,2026-12-05,live,https://www.apple.com/br/apple-music/,fewer_than_2_plan_prices,data\raw\live\2026-12-05\www.apple.com_br_732eb640fa9dbdca.html.gz
+applemusic,ar,2026-12-05,live,https://www.apple.com/ar/apple-music/,fetch_failed_or_not_fetched,
+applemusic,ro,2026-12-05,live,https://www.apple.com/ro/apple-music/,geo_mismatch: US page served,data\raw\live\2026-12-05\www.apple.com_ro_8155c81068aca9a2.html.gz
+applemusic,jp,2026-12-05,live,https://www.apple.com/jp/apple-music/,fewer_than_2_plan_prices,data\raw\live\2026-12-05\www.apple.com_jp_bd136bea4663a927.html.gz
+applemusic,il,2026-12-05,live,https://www.apple.com/il/apple-music/,not_apple_music_page,data\raw\live\2026-12-05\www.apple.com_il_7c502b4398257cfb.html.gz
+appletv,br,2026-12-05,live,https://www.apple.com/br/apple-tv/,no_price_near_trial_text,data\raw\live\2026-12-05\www.apple.com_br_b957f5218fa8afe9.html.gz
+appletv,ar,2026-12-05,live,https://www.apple.com/ar/apple-tv/,fetch_failed_or_not_fetched,
+appletv,es,2026-12-05,live,https://www.apple.com/es/apple-tv/,no_price_near_trial_text,data\raw\live\2026-12-05\www.apple.com_es_75e5f326ba258b7f.html.gz
+appletv,se,2026-12-05,live,https://www.apple.com/se/apple-tv/,no_price_near_trial_text,data\raw\live\2026-12-05\www.apple.com_se_91185eaa99768e98.html.gz
+appletv,ro,2026-12-05,live,https://www.apple.com/ro/apple-tv/,not_apple_tv_page,data\raw\live\2026-12-05\www.apple.com_ro_2659a357f8a5099d.html.gz
+appletv,in,2026-12-05,live,https://www.apple.com/in/apple-tv/,no_price_near_trial_text,data\raw\live\2026-12-05\www.apple.com_in_9ffd0eedfb2939ce.html.gz
+appletv,sg,2026-12-05,live,https://www.apple.com/sg/apple-tv/,no_price_near_trial_text,data\raw\live\2026-12-05\www.apple.com_sg_df755ff64c4fa3bd.html.gz
+appletv,il,2026-12-05,live,https://www.apple.com/il/apple-tv/,fetch_failed_or_not_fetched,
+appletv,au,2026-12-05,live,https://www.apple.com/au/apple-tv/,no_price_near_trial_text,data\raw\live\2026-12-05\www.apple.com_au_dced9ef2e74f6930.html.gz
+appletv,nz,2026-12-05,live,https://www.apple.com/nz/apple-tv/,no_price_near_trial_text,data\raw\live\2026-12-05\www.apple.com_nz_69fc5f7d651489c9.html.gz
+hbomax,us,2026-12-05,live,https://www.hbomax.com/us/en,no_from_price_found,data\raw\live\2026-12-05\www.hbomax.com_us_22ca7e3eb57705c5.html.gz
+hbomax,ca,2026-12-05,live,https://www.hbomax.com/ca/en,fetch_failed_or_not_fetched,
+hbomax,gb,2026-12-05,live,https://www.hbomax.com/gb/en,no_from_price_found,data\raw\live\2026-12-05\www.hbomax.com_gb_7d5794e7fd74010a.html.gz
+hbomax,nl,2026-12-05,live,https://www.hbomax.com/nl/nl,no_from_price_found,data\raw\live\2026-12-05\www.hbomax.com_nl_3d70df9211e5f101.html.gz
+hbomax,se,2026-12-05,live,https://www.hbomax.com/se/sv,no_from_price_found,data\raw\live\2026-12-05\www.hbomax.com_se_2acf6e73a21c73ef.html.gz
+hbomax,ch,2026-12-05,live,https://www.hbomax.com/ch/de,no_from_price_found,data\raw\live\2026-12-05\www.hbomax.com_ch_708f28abba1ee5b6.html.gz
+hbomax,ro,2026-12-05,live,https://www.hbomax.com/ro/ro,no_from_price_found,data\raw\live\2026-12-05\www.hbomax.com_ro_7de05559d163c7cc.html.gz
+hbomax,hu,2026-12-05,live,https://www.hbomax.com/hu/hu,no_from_price_found,data\raw\live\2026-12-05\www.hbomax.com_hu_59e125c2f5a31d16.html.gz
+hbomax,in,2026-12-05,live,https://www.hbomax.com/in/en,not_available_in_country,data\raw\live\2026-12-05\www.hbomax.com_in_bb799ef49abc7c4e.html.gz
+hbomax,jp,2026-12-05,live,https://www.hbomax.com/jp/ja,not_available_in_country,data\raw\live\2026-12-05\www.hbomax.com_jp_cb8b82101f39a6f7.html.gz
+hbomax,kr,2026-12-05,live,https://www.hbomax.com/kr/ko,fetch_failed_or_not_fetched,
+hbomax,id,2026-12-05,live,https://www.hbomax.com/id/en,no_from_price_found,data\raw\live\2026-12-05\www.hbomax.com_id_c5550e89a929353f.html.gz
+hbomax,sg,2026-12-05,live,https://www.hbomax.com/sg/en,no_from_price_found,data\raw\live\2026-12-05\www.hbomax.com_sg_729c4cbd0b775c56.html.gz
+hbomax,th,2026-12-05,live,https://www.hbomax.com/th/en,no_from_price_found,data\raw\live\2026-12-05\www.hbomax.com_th_be8619d7c44ed760.html.gz
+hbomax,il,2026-12-05,live,https://www.hbomax.com/il/en,no_from_price_found,data\raw\live\2026-12-05\www.hbomax.com_il_efdaab50ef930ee0.html.gz
+hbomax,au,2026-12-05,live,https://www.hbomax.com/au/en,no_from_price_found,data\raw\live\2026-12-05\www.hbomax.com_au_bccc3ba65217c119.html.gz
+hbomax,nz,2026-12-05,live,https://www.hbomax.com/nz/en,no_from_price_found,data\raw\live\2026-12-05\www.hbomax.com_nz_b5e134bf8f82622c.html.gz
+paramount,gb,2026-12-05,live,https://www.paramountplus.com/gb/,no_from_price_found,data\raw\live\2026-12-05\www.paramountplus.com_gb_51e5ac89a3efddb8.html.gz
+paramount,es,2026-12-05,live,https://www.paramountplus.com/es/,not_available_in_country (generic page),data\raw\live\2026-12-05\www.paramountplus.com_es_c51d3d9bb61ff0ca.html.gz
+paramount,nl,2026-12-05,live,https://www.paramountplus.com/nl/,not_available_in_country (generic page),data\raw\live\2026-12-05\www.paramountplus.com_nl_fb59c76670a5b8b9.html.gz
+paramount,pl,2026-12-05,live,https://www.paramountplus.com/pl/,not_available_in_country (generic page),data\raw\live\2026-12-05\www.paramountplus.com_pl_20f044d16a73c976.html.gz
+paramount,se,2026-12-05,live,https://www.paramountplus.com/se/,not_available_in_country (generic page),data\raw\live\2026-12-05\www.paramountplus.com_se_03199141e1f41e36.html.gz
+paramount,ro,2026-12-05,live,https://www.paramountplus.com/ro/,not_available_in_country (generic page),data\raw\live\2026-12-05\www.paramountplus.com_ro_b875a41337d5ec1f.html.gz
+paramount,hu,2026-12-05,live,https://www.paramountplus.com/hu/,not_available_in_country (generic page),data\raw\live\2026-12-05\www.paramountplus.com_hu_62283f042afdffdf.html.gz
+paramount,in,2026-12-05,live,https://www.paramountplus.com/in/,not_available_in_country (generic page),data\raw\live\2026-12-05\www.paramountplus.com_in_4d34ae0a3a3759bb.html.gz
+paramount,jp,2026-12-05,live,https://www.paramountplus.com/jp/,no_from_price_found,data\raw\live\2026-12-05\www.paramountplus.com_jp_08ecc675c602483f.html.gz
+paramount,kr,2026-12-05,live,https://www.paramountplus.com/kr/,not_available_in_country (generic page),data\raw\live\2026-12-05\www.paramountplus.com_kr_3de551b2530fc35c.html.gz
+paramount,id,2026-12-05,live,https://www.paramountplus.com/id/,not_available_in_country (generic page),data\raw\live\2026-12-05\www.paramountplus.com_id_9e48895f6a0e8a3c.html.gz
+paramount,sg,2026-12-05,live,https://www.paramountplus.com/sg/,not_available_in_country (generic page),data\raw\live\2026-12-05\www.paramountplus.com_sg_a4e459c333339f81.html.gz
+paramount,th,2026-12-05,live,https://www.paramountplus.com/th/,not_available_in_country (generic page),data\raw\live\2026-12-05\www.paramountplus.com_th_b64515bc2bf94c2e.html.gz
+paramount,il,2026-12-05,live,https://www.paramountplus.com/il/,not_available_in_country (generic page),data\raw\live\2026-12-05\www.paramountplus.com_il_d9d1044884084c5a.html.gz
+paramount,nz,2026-12-05,live,https://www.paramountplus.com/nz/,not_available_in_country (generic page),data\raw\live\2026-12-05\www.paramountplus.com_nz_5ffe7c3bda6c4adb.html.gz
+crunchyroll,co,2026-12-05,live,https://www.crunchyroll.com/premium,no_local_currency_price,data\raw\live\2026-12-05\www.crunchyroll.com_co_132e7b8925123f8b.html.gz
+crunchyroll,jp,2026-12-05,live,https://www.crunchyroll.com/premium,plan_cards_not_rendered,data\raw\live\2026-12-05\www.crunchyroll.com_jp_f78e67b2b870df8a.html.gz
+crunchyroll,kr,2026-12-05,live,https://www.crunchyroll.com/premium,no_local_currency_price,data\raw\live\2026-12-05\www.crunchyroll.com_kr_b43d1d8310dff59c.html.gz
+crunchyroll,il,2026-12-05,live,https://www.crunchyroll.com/premium,no_local_currency_price,data\raw\live\2026-12-05\www.crunchyroll.com_il_6f37dafabade086f.html.gz
+crunchyroll,nz,2026-12-05,live,https://www.crunchyroll.com/premium,no_local_currency_price,data\raw\live\2026-12-05\www.crunchyroll.com_nz_9857f01cb4753019.html.gz
+disney,ar,2026-12-05,live,https://www.disneyplus.com/es-ar,no_premium_monthly_price_in_html (JS-rendered or plan absent),data\raw\live\2026-12-05\www.disneyplus.com_ar_7a97d83a5649f7b6.html.gz
+disney,cl,2026-12-05,live,https://www.disneyplus.com/es-cl,no_premium_monthly_price_in_html (JS-rendered or plan absent),data\raw\live\2026-12-05\www.disneyplus.com_cl_f849e5c27531af3d.html.gz
+disney,es,2026-12-05,live,https://www.disneyplus.com/es-es,no_premium_monthly_price_in_html (JS-rendered or plan absent),data\raw\live\2026-12-05\www.disneyplus.com_es_d12e80b5dc7ed409.html.gz
+disney,it,2026-12-05,live,https://www.disneyplus.com/it-it,no_premium_monthly_price_in_html (JS-rendered or plan absent),data\raw\live\2026-12-05\www.disneyplus.com_it_3b8c47732fad0454.html.gz
+disney,hu,2026-12-05,live,https://www.disneyplus.com/hu-hu,no_premium_monthly_price_in_html (JS-rendered or plan absent),data\raw\live\2026-12-05\www.disneyplus.com_hu_6e6fd78cb20de96a.html.gz
+disney,jp,2026-12-05,live,https://www.disneyplus.com/ja-jp,no_premium_monthly_price_in_html (JS-rendered or plan absent),data\raw\live\2026-12-05\www.disneyplus.com_jp_f4d122876b06271d.html.gz
+disney,il,2026-12-05,live,https://www.disneyplus.com/he-il,no_premium_monthly_price_in_html (JS-rendered or plan absent),data\raw\live\2026-12-05\www.disneyplus.com_il_4a5a0cf7bdf40061.html.gz
+disney,au,2026-12-05,live,https://www.disneyplus.com/en-au,no_premium_monthly_price_in_html (JS-rendered or plan absent),data\raw\live\2026-12-05\www.disneyplus.com_au_055e9503274a29f1.html.gz

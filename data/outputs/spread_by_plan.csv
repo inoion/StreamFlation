@@ -1,0 +1,15 @@
+plan_id,plan_title,n_countries,min_usd,max_usd,cheapest,priciest,min_ppp,max_ppp,spread_usd_x,spread_ppp_x
+applemusic:individual,Apple Music Individual,22,1.49,17.45,India,Switzerland,6.92,21.0,11.71,3.03
+appletv:monthly,Apple TV (monthly),17,4.92,14.99,South Korea,United States,7.96,24.67,3.05,3.1
+crunchyroll:fan,Crunchyroll Fan (monthly),20,2.91,10.42,Thailand,Switzerland,6.94,12.69,3.58,1.83
+deezer:premium,Deezer Premium,19,1.54,17.51,Argentina,Switzerland,4.41,21.0,11.37,4.76
+disney:premium,Disney+ Premium (no ads),18,6.46,27.4,Indonesia,Switzerland,14.56,35.82,4.24,2.46
+hbomax:lowest_monthly,"HBO Max, cheapest monthly plan",10,3.33,7.55,Argentina,France,8.44,15.23,2.27,1.8
+hulu:live_tv_with_ads,Hulu + Live TV with ads (US only),1,99.99,99.99,United States,United States,99.99,99.99,1.0,1.0
+netflix:standard,Netflix Standard (no ads),26,5.37,26.82,India,Switzerland,15.0,34.58,4.99,2.31
+paramount:lowest_monthly,"Paramount+, cheapest monthly plan",12,3.45,9.25,Argentina,Switzerland,5.71,15.33,2.68,2.68
+peacock:premium,"Peacock Premium (with ads, US only)",1,12.99,12.99,United States,United States,12.99,12.99,1.0,1.0
+spotify:individual,Spotify Premium Individual,25,1.49,18.68,India,Switzerland,6.92,21.0,12.54,3.03
+tidal:individual,TIDAL Individual,9,4.19,16.82,Brazil,United Kingdom,5.0,21.0,4.01,4.2
+youtubetv:base,YouTube TV base plan (US only),1,89.99,89.99,United States,United States,89.99,89.99,1.0,1.0
+ytpremium:individual,YouTube Premium Individual,26,1.6,20.96,India,Switzerland,7.42,28.0,13.1,3.77

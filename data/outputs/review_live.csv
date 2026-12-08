@@ -1,0 +1,539 @@
+service,country,plan,amount,currency,tax_included,conf,context
+peacock,us,select,8.99,USD,no_custom,0.9,"| Additionally, you can sign up for the Peacock Select Tier for $8.99/month or | $89.99/year. | Help us impro"
+peacock,us,premium,12.99,USD,no_custom,0.9,t? | Full guide | You can sign up for a Peacock Premium plan at $12.99 a month (+tax) or $129.99 | per year (+
+peacock,us,premium_plus,19.99,USD,no_custom,0.9,"ted exceptions)*, you can sign up for a Peacock Premium Plus plan for $19.99 a month (+tax) or $199.99 per year (+ta"
+crunchyroll,us,fan,9.99,USD,no_stated,0.9,r Premium | Monthly | Yearly | Save 16% | Fan | $9.99/mo | + Applicable taxes | No ads* | Com
+crunchyroll,us,mega_fan,13.99,USD,no_stated,0.9, trial | Skip free trial | Most Popular | Mega Fan | $13.99/mo | + Applicable taxes | No ads* | Com
+crunchyroll,us,ultimate_fan,17.99,USD,no_stated,0.9,tart 7-Day free trial | Skip free trial | Ultimate Fan | $17.99/mo | + Applicable taxes | No ads* | Com
+crunchyroll,ca,fan,10.99,CAD,no_stated,0.9,r Premium | Monthly | Yearly | Save 16% | Fan | CA$10.99/mo | + Applicable taxes | No ads* | Com
+crunchyroll,ca,mega_fan,13.49,CAD,no_stated,0.9, trial | Skip free trial | Most Popular | Mega Fan | CA$13.49/mo | + Applicable taxes | No ads* | Com
+crunchyroll,ca,ultimate_fan,17.99,CAD,no_stated,0.9,tart 7-Day free trial | Skip free trial | Ultimate Fan | CA$17.99/mo | + Applicable taxes | No ads* | Com
+crunchyroll,mx,fan,129.0,MXN,yes_law,0.9,r Premium | Monthly | Yearly | Save 40% | Fan | MX$129.00/mo | IVA Inclusive | No ads* | Complete
+crunchyroll,mx,mega_fan,159.0,MXN,yes_law,0.9, trial | Skip free trial | Most Popular | Mega Fan | MX$159.00/mo | IVA Inclusive | No ads* | Complete
+crunchyroll,br,fan,19.9,BRL,yes_law,0.9,r Premium | Monthly | Yearly | Save 40% | Fan | R$19.90/mo | IVA Inclusive | No ads* | Complete
+crunchyroll,br,mega_fan,24.9,BRL,yes_law,0.9, trial | Skip free trial | Most Popular | Mega Fan | R$24.90/mo | IVA Inclusive | No ads* | Complete
+crunchyroll,ar,fan,5199.0,ARS,no_stated,0.9,"r Premium | Monthly | Yearly | Save 40% | Fan | ARS 5,199.00/mo | + Applicable taxes | No ads* | Com"
+crunchyroll,ar,mega_fan,6099.0,ARS,no_stated,0.9," trial | Skip free trial | Most Popular | Mega Fan | ARS 6,099.00/mo | + Applicable taxes | No ads* | Com"
+crunchyroll,cl,fan,5490.0,CLP,yes_law,0.9,"r Premium | Monthly | Yearly | Save 40% | Fan | CLP 5,490/mo | IVA Inclusive | No ads* | Complete"
+crunchyroll,cl,mega_fan,6490.0,CLP,yes_law,0.9," trial | Skip free trial | Most Popular | Mega Fan | CLP 6,490/mo | IVA Inclusive | No ads* | Complete"
+crunchyroll,gb,fan,5.99,GBP,yes_law,0.9,r Premium | Monthly | Yearly | Save 16% | Fan | £5.99/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,gb,mega_fan,6.99,GBP,yes_law,0.9, trial | Skip free trial | Most Popular | Mega Fan | £6.99/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,gb,ultimate_fan,9.99,GBP,yes_law,0.9,tart 7-Day free trial | Skip free trial | Ultimate Fan | £9.99/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,de,fan,5.99,EUR,yes_law,0.9,r Premium | Monthly | Yearly | Save 33% | Fan | €5.99/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,de,mega_fan,7.49,EUR,yes_law,0.9, trial | Skip free trial | Most Popular | Mega Fan | €7.49/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,fr,fan,6.99,EUR,yes_law,0.9,r Premium | Monthly | Yearly | Save 16% | Fan | €6.99/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,fr,mega_fan,8.99,EUR,yes_law,0.9, trial | Skip free trial | Most Popular | Mega Fan | €8.99/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,es,fan,5.99,EUR,yes_law,0.9,r Premium | Monthly | Yearly | Save 33% | Fan | €5.99/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,es,mega_fan,7.49,EUR,yes_law,0.9, trial | Skip free trial | Most Popular | Mega Fan | €7.49/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,it,fan,5.99,EUR,yes_law,0.9,r Premium | Monthly | Yearly | Save 33% | Fan | €5.99/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,it,mega_fan,7.49,EUR,yes_law,0.9, trial | Skip free trial | Most Popular | Mega Fan | €7.49/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,nl,fan,7.99,EUR,yes_law,0.9,r Premium | Monthly | Yearly | Save 33% | Fan | €7.99/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,nl,mega_fan,10.99,EUR,yes_law,0.9, trial | Skip free trial | Most Popular | Mega Fan | €10.99/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,pl,fan,24.99,PLN,yes_law,0.9,r Premium | Monthly | Yearly | Save 31% | Fan | PLN 24.99/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,pl,mega_fan,29.99,PLN,yes_law,0.9, trial | Skip free trial | Most Popular | Mega Fan | PLN 29.99/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,se,fan,85.0,SEK,yes_law,0.9,r Premium | Monthly | Yearly | Save 16% | Fan | SEK 85.00/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,se,mega_fan,99.0,SEK,yes_law,0.9, trial | Skip free trial | Most Popular | Mega Fan | SEK 99.00/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,ch,fan,8.9,CHF,yes_law,0.9,r Premium | Monthly | Yearly | Save 15% | Fan | CHF 8.90/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,ch,mega_fan,11.9,CHF,yes_law,0.9, trial | Skip free trial | Most Popular | Mega Fan | CHF 11.90/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,ro,fan,24.99,RON,yes_law,0.9,r Premium | Monthly | Yearly | Save 25% | Fan | RON 24.99/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,ro,mega_fan,31.99,RON,yes_law,0.9, trial | Skip free trial | Most Popular | Mega Fan | RON 31.99/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,hu,fan,1890.0,HUF,yes_law,0.9,"r Premium | Monthly | Yearly | Save 16% | Fan | HUF 1,890/mo | VAT Inclusive | No ads* | Complete"
+crunchyroll,hu,mega_fan,2450.0,HUF,yes_law,0.9," trial | Skip free trial | Most Popular | Mega Fan | HUF 2,450/mo | VAT Inclusive | No ads* | Complete"
+crunchyroll,in,fan_annual,469.0,INR,yes_law,0.9,ium | Monthly | Yearly | Save Up To 60% | Fan | ₹469/yr | No ads* | Complete access to Crunc
+crunchyroll,in,mega_fan_annual,569.0,INR,yes_law,0.9, trial | Skip free trial | Most Popular | Mega Fan | ₹569/yr | No ads* | Complete access to Crunc
+crunchyroll,in,ultimate_fan_annual,999.0,INR,yes_law,0.9,tart 7-Day free trial | Skip free trial | Ultimate Fan | ₹999/yr | No ads* | Complete access to Crunc
+crunchyroll,id,fan_annual,187000.0,IDR,yes_law,0.9,"r Premium | Monthly | Yearly | Save 60% | Fan | IDR 187,000/yr | (IDR 15,583.33/mo) | VAT Inclusive"
+crunchyroll,id,mega_fan_annual,235000.0,IDR,yes_law,0.9," trial | Skip free trial | Most Popular | Mega Fan | IDR 235,000/yr | (IDR 19,583.33/mo) | VAT Inclusive"
+crunchyroll,sg,fan,5.49,SGD,yes_stated,0.9,r Premium | Monthly | Yearly | Save 16% | Fan | SGD 5.49/mo | GST Inclusive | No ads* | Complete
+crunchyroll,sg,mega_fan,6.99,SGD,yes_stated,0.9, trial | Skip free trial | Most Popular | Mega Fan | SGD 6.99/mo | GST Inclusive | No ads* | Complete
+crunchyroll,th,fan,99.0,THB,yes_law,0.9,r Premium | Monthly | Yearly | Save 32% | Fan | THB 99.00/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,th,mega_fan,119.0,THB,yes_law,0.9, trial | Skip free trial | Most Popular | Mega Fan | THB 119.00/mo | VAT Inclusive | No ads* | Complete
+crunchyroll,au,fan,11.99,AUD,yes_stated,0.9,r Premium | Monthly | Yearly | Save 16% | Fan | A$11.99/mo | GST Inclusive | No ads* | Complete
+crunchyroll,au,mega_fan,14.99,AUD,yes_stated,0.9, trial | Skip free trial | Most Popular | Mega Fan | A$14.99/mo | GST Inclusive | No ads* | Complete
+crunchyroll,au,ultimate_fan,18.99,AUD,yes_stated,0.9,tart 7-Day free trial | Skip free trial | Ultimate Fan | A$18.99/mo | GST Inclusive | No ads* | Complete
+netflix,us,standard_ads,8.99,USD,no_stated,0.95,| Standard with ads | : $8.99 / month
+netflix,us,standard,19.99,USD,no_stated,0.95,| Standard | : $19.99 / month
+netflix,us,premium,26.99,USD,no_stated,0.95,| Premium | : $26.99 / month
+netflix,ca,standard_ads,7.99,CAD,no_stated,0.95,| Standard with ads | : 7.99 CAD / month
+netflix,ca,standard,18.99,CAD,no_stated,0.95,| Standard | : 18.99 CAD / month
+netflix,ca,premium,23.99,CAD,no_stated,0.95,| Premium | : 23.99 CAD / month
+netflix,mx,standard_ads,139.0,MXN,yes_law,0.95,| Standard with ads | : $139 MXN  / month
+netflix,mx,standard,269.0,MXN,yes_law,0.95,| Standard | : $269 MXN / month
+netflix,mx,premium,369.0,MXN,yes_law,0.95,| Premium | : $369 MXN / month
+netflix,br,standard_ads,25.9,BRL,yes_law,0.95,"| Standard with ads | : R$25,90 / month"
+netflix,br,standard,51.9,BRL,yes_law,0.95,"| Standard | : R$51,90 / month"
+netflix,br,premium,71.9,BRL,yes_law,0.95,"| Premium | : R$71,90 / month"
+netflix,ar,basic,8999.0,ARS,no_stated,0.95,"| Basic | : ARS8,999 / month"
+netflix,ar,standard,14999.0,ARS,no_stated,0.95,"| Standard | : ARS14,999 / month"
+netflix,ar,premium,19999.0,ARS,no_stated,0.95,"| Premium | : ARS19,999 / month"
+netflix,cl,basic,7190.0,CLP,yes_law,0.95,"| Basic | : $7,190 CLP / month"
+netflix,cl,standard,9990.0,CLP,yes_law,0.95,"| Standard | : $9,990 CLP / month"
+netflix,cl,premium,12990.0,CLP,yes_law,0.95,"| Premium | : $12,990 CLP / month"
+netflix,co,basic,18900.0,COP,yes_law,0.95,"| Basic | : 18,900 COP / month"
+netflix,co,standard,32900.0,COP,yes_law,0.95,"| Standard | : 32,900 COP / month"
+netflix,co,premium,50900.0,COP,yes_law,0.95,"| Premium | : 50,900 COP / month"
+netflix,gb,standard,13.99,GBP,yes_law,0.95,| Standard | : £13.99 / month
+netflix,gb,premium,20.99,GBP,yes_law,0.95,| Premium | : £20.99 / month
+netflix,de,standard_ads,6.99,EUR,yes_law,0.95,| Standard with ads | : 6.99€  / month
+netflix,de,standard,15.99,EUR,yes_law,0.95,| Standard | : 15.99€ / month
+netflix,de,premium,21.99,EUR,yes_law,0.95,| Premium | : 21.99€ / month
+netflix,fr,standard_ads,7.99,EUR,yes_law,0.95,| Standard with ads | : 7.99€  / month
+netflix,fr,standard,14.99,EUR,yes_law,0.95,| Standard | : 14.99€ / month
+netflix,fr,premium,21.99,EUR,yes_law,0.95,| Premium | : 21.99€ / month
+netflix,es,standard_ads,8.99,EUR,yes_law,0.95,| Standard with ads | : 8.99€  / month
+netflix,es,standard,14.99,EUR,yes_law,0.95,| Standard | : 14.99€ / month
+netflix,es,premium,21.99,EUR,yes_law,0.95,| Premium | : 21.99€ / month
+netflix,it,standard_ads,7.99,EUR,yes_law,0.95,| Standard with ads | : 7.99€  / month
+netflix,it,standard,14.99,EUR,yes_law,0.95,| Standard | : 14.99€ / month
+netflix,it,premium,21.99,EUR,yes_law,0.95,| Premium | : 21.99€ / month
+netflix,nl,basic,9.99,EUR,yes_law,0.95,| Basic | : 9.99€ /month
+netflix,nl,standard,15.99,EUR,yes_law,0.95,| Standard | : 15.99€ /month
+netflix,nl,premium,20.99,EUR,yes_law,0.95,| Premium | : 20.99€ /month
+netflix,pl,basic,37.0,PLN,yes_law,0.95,| Basic | : 37 PLN / month
+netflix,pl,standard,55.0,PLN,yes_law,0.95,| Standard | : 55 PLN / month
+netflix,pl,premium,75.0,PLN,yes_law,0.95,| Premium | : 75 PLN / month
+netflix,se,basic,129.0,SEK,yes_law,0.95,| Basic | : SEK 129 / month
+netflix,se,standard,169.0,SEK,yes_law,0.95,| Standard | : SEK 169 / month
+netflix,se,premium,219.0,SEK,yes_law,0.95,| Premium | : SEK 219 / month
+netflix,ch,basic,14.9,CHF,yes_law,0.95,"| Basic | : 14,90 CHF / month"
+netflix,ch,standard,22.9,CHF,yes_law,0.95,"| Standard | : 22,90 CHF / month"
+netflix,ch,premium,29.9,CHF,yes_law,0.95,"| Premium | : 29,90 CHF / month"
+netflix,hu,basic,3190.0,HUF,yes_law,0.95,| Basic | : 3190 Ft / month
+netflix,hu,standard,4490.0,HUF,yes_law,0.95,| Standard | : 4490 Ft / month
+netflix,hu,premium,5690.0,HUF,yes_law,0.95,| Premium | : 5690 Ft / month
+netflix,in,basic,199.0,INR,yes_law,0.95,| Basic | : ₹199 INR/month
+netflix,in,standard,499.0,INR,yes_law,0.95,| Standard | : ₹499 INR/month
+netflix,in,premium,649.0,INR,yes_law,0.95,| Premium | : ₹649 INR/month
+netflix,jp,standard_ads,990.0,JPY,yes_law,0.95,| Standard with ads | *: 990 JPY/month
+netflix,jp,standard,1790.0,JPY,yes_law,0.95,"| Standard | : 1,790 JPY/month"
+netflix,jp,premium,2590.0,JPY,yes_law,0.95,"| Premium | : 2,590 JPY/month"
+netflix,kr,standard_ads,7000.0,KRW,yes_law,0.95,"| Standard with ads | : 7,000 KRW  / month"
+netflix,kr,standard,13500.0,KRW,yes_law,0.95,"| Standard | : 13,500 KRW / month"
+netflix,kr,premium,17000.0,KRW,yes_law,0.95,"| Premium | : 17,000 KRW / month"
+netflix,id,mobile,54000.0,IDR,yes_law,0.95,"| Mobile | : 54,000 IDR / month"
+netflix,id,basic,65000.0,IDR,yes_law,0.95,"| Basic | : 65,000 IDR / month"
+netflix,id,standard,120000.0,IDR,yes_law,0.95,"| Standard | : 120,000 IDR / month"
+netflix,id,premium,186000.0,IDR,yes_law,0.95,"| Premium | : 186,000 IDR / month"
+netflix,sg,basic,15.98,SGD,yes_law,0.95,| Basic | : 15.98 SGD / month
+netflix,sg,standard,22.98,SGD,yes_law,0.95,| Standard | : 22.98 SGD / month
+netflix,sg,premium,29.98,SGD,yes_law,0.95,| Premium | : 29.98 SGD / month
+netflix,th,mobile,99.0,THB,yes_law,0.95,| Mobile | : 99 THB / month
+netflix,th,basic,169.0,THB,yes_law,0.95,| Basic | : 169 THB / month
+netflix,th,standard,349.0,THB,yes_law,0.95,| Standard | : 349 THB / month
+netflix,th,premium,419.0,THB,yes_law,0.95,| Premium | : 419 THB / month
+netflix,il,basic,32.9,ILS,yes_law,0.95,| Basic | : 32.90 ILS / month
+netflix,il,standard,54.9,ILS,yes_law,0.95,| Standard | : 54.90 ILS / month
+netflix,il,premium,69.9,ILS,yes_law,0.95,| Premium | : 69.90 ILS / month
+netflix,au,standard_ads,9.99,AUD,yes_law,0.95,| Standard with ads | : AU$9.99 / month
+netflix,au,standard,20.99,AUD,yes_law,0.95,| Standard | : AU$20.99 / month
+netflix,au,premium,28.99,AUD,yes_law,0.95,| Premium | : AU$28.99 / month
+netflix,nz,basic,17.99,NZD,yes_law,0.95,| Basic | : NZ$17.99 / month
+netflix,nz,standard,25.99,NZD,yes_law,0.95,| Standard | : NZ$25.99 / month
+netflix,nz,premium,33.99,NZD,yes_law,0.95,| Premium | : NZ$33.99 / month
+spotify,us,individual,12.99,USD,no_custom,0.95,PREMIUM_INDIVIDUAL: $12.99 / month after | intro_offer=True
+spotify,us,student,6.99,USD,no_custom,0.95,PREMIUM_STUDENT: $6.99 / month after | intro_offer=True
+spotify,us,duo,18.99,USD,no_custom,0.95,PREMIUM_DUO: $18.99 / month | intro_offer=False
+spotify,us,family,21.99,USD,no_custom,0.95,PREMIUM_FAMILY: $21.99 / month | intro_offer=False
+spotify,ca,individual,13.99,CAD,no_custom,0.95,PREMIUM_INDIVIDUAL: $13.99 / month after. Cancel anytime. | intro_offer=True
+spotify,ca,student,6.39,CAD,no_custom,0.95,PREMIUM_STUDENT: $6.39 / month after. Cancel anytime. | intro_offer=True
+spotify,ca,duo,19.99,CAD,no_custom,0.95,PREMIUM_DUO: $19.99 / month | intro_offer=False
+spotify,ca,family,23.99,CAD,no_custom,0.95,PREMIUM_FAMILY: $23.99 / month | intro_offer=False
+spotify,mx,individual,139.0,MXN,yes_law,0.95,"PREMIUM_INDIVIDUAL: Después, cuesta $139 por mes | intro_offer=True"
+spotify,mx,student,74.0,MXN,yes_law,0.95,"PREMIUM_STUDENT: Después, cuesta $74 por mes | intro_offer=True"
+spotify,mx,duo,189.0,MXN,yes_law,0.95,PREMIUM_DUO: $189/mes | intro_offer=False
+spotify,mx,family,239.0,MXN,yes_law,0.95,PREMIUM_FAMILY: $239/mes | intro_offer=False
+spotify,br,individual,23.9,BRL,yes_law,0.95,"PREMIUM_INDIVIDUAL: Depois é só R$ 23,90/mês | intro_offer=True"
+spotify,br,student,12.9,BRL,yes_law,0.95,"PREMIUM_STUDENT: Depois é só R$ 12,90/mês | intro_offer=True"
+spotify,br,duo,31.9,BRL,yes_law,0.95,"PREMIUM_DUO: R$ 31,90/mês | intro_offer=False"
+spotify,br,family,40.9,BRL,yes_law,0.95,"PREMIUM_FAMILY: R$ 40,90/mês | intro_offer=False"
+spotify,ar,individual,4499.0,ARS,no_stated,0.95,"PREMIUM_INDIVIDUAL: Después, cuesta $ 4.499*** al mes | intro_offer=True"
+spotify,ar,student,2299.0,ARS,no_stated,0.95,"PREMIUM_STUDENT: Después, cuesta $ 2.299*** al mes | intro_offer=True"
+spotify,ar,duo,5999.0,ARS,no_stated,0.95,PREMIUM_DUO: $ 5.999*** al mes | intro_offer=False
+spotify,ar,family,7599.0,ARS,no_stated,0.95,PREMIUM_FAMILY: $ 7.599*** al mes | intro_offer=False
+spotify,cl,individual,4950.0,CLP,yes_law,0.95,"PREMIUM_INDIVIDUAL: Después, $4.950 por mes | intro_offer=True"
+spotify,cl,student,2700.0,CLP,yes_law,0.95,"PREMIUM_STUDENT: Después, $2.700 por mes | intro_offer=True"
+spotify,cl,duo,6750.0,CLP,yes_law,0.95,PREMIUM_DUO: $6.750 al mes | intro_offer=False
+spotify,cl,family,8250.0,CLP,yes_law,0.95,PREMIUM_FAMILY: $8.250 al mes | intro_offer=False
+spotify,co,individual,18500.0,COP,yes_law,0.95,"PREMIUM_INDIVIDUAL: Después, $ 18.500 por mes | intro_offer=True"
+spotify,co,student,10100.0,COP,yes_law,0.95,"PREMIUM_STUDENT: Después, $ 10.100 por mes | intro_offer=True"
+spotify,co,duo,24500.0,COP,yes_law,0.95,PREMIUM_DUO: $ 24.500 al mes | intro_offer=False
+spotify,co,family,30500.0,COP,yes_law,0.95,PREMIUM_FAMILY: $ 30.500 al mes | intro_offer=False
+spotify,gb,individual,12.99,GBP,yes_law,0.95,PREMIUM_INDIVIDUAL: £12.99/month after | intro_offer=True
+spotify,gb,student,5.99,GBP,yes_law,0.95,PREMIUM_STUDENT: £5.99/month after | intro_offer=True
+spotify,gb,duo,17.99,GBP,yes_law,0.95,PREMIUM_DUO: £17.99 / month | intro_offer=False
+spotify,gb,family,21.99,GBP,yes_law,0.95,PREMIUM_FAMILY: £21.99 / month | intro_offer=False
+spotify,de,individual,12.99,EUR,yes_law,0.95,"PREMIUM_INDIVIDUAL: Danach 12,99 €/Monat | intro_offer=True"
+spotify,de,student,6.99,EUR,yes_law,0.95,"PREMIUM_STUDENT: Danach 6,99 €/Monat | intro_offer=True"
+spotify,de,duo,17.99,EUR,yes_law,0.95,"PREMIUM_DUO: 17,99 €/Monat | intro_offer=False"
+spotify,de,family,21.99,EUR,yes_law,0.95,"PREMIUM_FAMILY: 21,99 €/Monat | intro_offer=False"
+spotify,fr,individual,12.14,EUR,yes_law,0.95,"PREMIUM_INDIVIDUAL: 12,14 €/mois ensuite | intro_offer=True"
+spotify,fr,student,7.07,EUR,yes_law,0.95,"PREMIUM_STUDENT: 7,07 €/mois ensuite | intro_offer=True"
+spotify,fr,duo,17.2,EUR,yes_law,0.95,"PREMIUM_DUO: 17,20 €/mois | intro_offer=False"
+spotify,fr,family,21.24,EUR,yes_law,0.95,"PREMIUM_FAMILY: 21,24 €/mois | intro_offer=False"
+spotify,es,individual,11.99,EUR,yes_law,0.95,"PREMIUM_INDIVIDUAL: Después, 11,99 €/mes | intro_offer=True"
+spotify,es,student,6.49,EUR,yes_law,0.95,"PREMIUM_STUDENT: Después, 6,49 €/mes | intro_offer=True"
+spotify,es,duo,16.99,EUR,yes_law,0.95,"PREMIUM_DUO: 16,99 € al mes | intro_offer=False"
+spotify,es,family,20.99,EUR,yes_law,0.95,"PREMIUM_FAMILY: 20,99 € al mes | intro_offer=False"
+spotify,it,individual,11.99,EUR,yes_law,0.95,"PREMIUM_INDIVIDUAL: Dopo, 11,99 € al mese | intro_offer=True"
+spotify,it,student,6.49,EUR,yes_law,0.95,"PREMIUM_STUDENT: Dopo, 6,49 € al mese | intro_offer=True"
+spotify,it,duo,16.99,EUR,yes_law,0.95,"PREMIUM_DUO: 16,99 € / mese | intro_offer=False"
+spotify,it,family,20.99,EUR,yes_law,0.95,"PREMIUM_FAMILY: 20,99 € / mese | intro_offer=False"
+spotify,nl,individual,13.99,EUR,yes_law,0.95,"PREMIUM_INDIVIDUAL: Daarna € 13,99 per maand | intro_offer=True"
+spotify,nl,student,6.99,EUR,yes_law,0.95,"PREMIUM_STUDENT: Daarna € 6,99 per maand | intro_offer=True"
+spotify,nl,duo,19.99,EUR,yes_law,0.95,"PREMIUM_DUO: € 19,99 per maand | intro_offer=False"
+spotify,nl,family,23.99,EUR,yes_law,0.95,"PREMIUM_FAMILY: € 23,99 per maand | intro_offer=False"
+spotify,pl,individual,26.99,PLN,yes_law,0.95,"PREMIUM_INDIVIDUAL: Po tym okresie 26,99 zł/miesiąc. | intro_offer=True"
+spotify,pl,student,14.49,PLN,yes_law,0.95,"PREMIUM_STUDENT: Po tym okresie 14,49 zł/miesiąc. | intro_offer=True"
+spotify,pl,duo,36.99,PLN,yes_law,0.95,"PREMIUM_DUO: 36,99 zł miesięcznie | intro_offer=False"
+spotify,pl,family,45.99,PLN,yes_law,0.95,"PREMIUM_FAMILY: 45,99 zł miesięcznie | intro_offer=False"
+spotify,se,individual,149.0,SEK,yes_law,0.95,PREMIUM_INDIVIDUAL: 149 kr/månad därefter | intro_offer=True
+spotify,se,student,70.0,SEK,yes_law,0.95,PREMIUM_STUDENT: 70 kr/månad därefter | intro_offer=True
+spotify,se,duo,199.0,SEK,yes_law,0.95,PREMIUM_DUO: 199 kr/månad | intro_offer=False
+spotify,se,family,249.0,SEK,yes_law,0.95,PREMIUM_FAMILY: 249 kr/månad | intro_offer=False
+spotify,ch,individual,15.95,CHF,yes_law,0.95,PREMIUM_INDIVIDUAL: Danach CHF 15.95/Monat | intro_offer=True
+spotify,ch,student,8.95,CHF,yes_law,0.95,PREMIUM_STUDENT: Danach CHF 8.95/Monat | intro_offer=True
+spotify,ch,duo,21.95,CHF,yes_law,0.95,PREMIUM_DUO: CHF 21.95/Monat | intro_offer=False
+spotify,ch,family,26.95,CHF,yes_law,0.95,PREMIUM_FAMILY: CHF 26.95/Monat | intro_offer=False
+spotify,ro,individual,26.0,RON,yes_law,0.95,PREMIUM_INDIVIDUAL: 26 RON/lună după | intro_offer=True
+spotify,ro,student,14.0,RON,yes_law,0.95,PREMIUM_STUDENT: 14 RON/lună după | intro_offer=True
+spotify,ro,duo,35.0,RON,yes_law,0.95,PREMIUM_DUO: 35 RON/lună | intro_offer=False
+spotify,ro,family,42.0,RON,yes_law,0.95,PREMIUM_FAMILY: 42 RON/lună | intro_offer=False
+spotify,hu,individual,2190.0,HUF,yes_law,0.95,PREMIUM_INDIVIDUAL: Utána 2190 Ft/hó | intro_offer=True
+spotify,hu,student,1190.0,HUF,yes_law,0.95,PREMIUM_STUDENT: Utána 1190 Ft/hó | intro_offer=True
+spotify,hu,duo,3090.0,HUF,yes_law,0.95,PREMIUM_DUO: 3090 Ft/hó | intro_offer=False
+spotify,hu,family,3690.0,HUF,yes_law,0.95,PREMIUM_FAMILY: 3690 Ft/hó | intro_offer=False
+spotify,in,individual,139.0,INR,yes_law,0.95,PREMIUM_STANDARD: ₹139/month after | intro_offer=True
+spotify,in,platinum,299.0,INR,yes_law,0.95,PLATINUM: ₹299 / month | intro_offer=False
+spotify,in,student,69.0,INR,yes_law,0.95,PREMIUM_STANDARD_STUDENT: ₹69/month after | intro_offer=True
+spotify,jp,individual,1080.0,JPY,yes_law,0.95,"PREMIUM_INDIVIDUAL: キャンペーン期間終了後は月額￥1,080 | intro_offer=True"
+spotify,jp,student,580.0,JPY,yes_law,0.95,PREMIUM_STUDENT: キャンペーン期間終了後は月額￥580 | intro_offer=True
+spotify,jp,duo,1480.0,JPY,yes_law,0.95,"PREMIUM_DUO: 月額￥1,480 | intro_offer=False"
+spotify,jp,family,1880.0,JPY,yes_law,0.95,"PREMIUM_FAMILY: 月額￥1,880 | intro_offer=False"
+spotify,kr,individual,11990.0,KRW,yes_stated,0.95,"PREMIUM_INDIVIDUAL: 체험 기간 종료 후 매월 ₩11,990(부가세 포함) 결제 | intro_offer=True"
+spotify,kr,premium_basic,8690.0,KRW,yes_stated,0.95,"PREMIUM_BASIC: 매월 ₩8,690(부가세 포함) | intro_offer=False"
+spotify,kr,student,6600.0,KRW,yes_stated,0.95,"PREMIUM_STUDENT: 체험 기간 종료 후 매월 ₩6,600(부가세 포함) 결제 | intro_offer=True"
+spotify,kr,duo,17985.0,KRW,yes_stated,0.95,"PREMIUM_DUO: 매월 ₩17,985(부가세 포함) | intro_offer=False"
+spotify,id,individual,59900.0,IDR,yes_law,0.95,PREMIUM_STANDARD: Rp 59.900/bulan sesudahnya | intro_offer=True
+spotify,id,platinum,119900.0,IDR,yes_law,0.95,PLATINUM: Rp 119.900/bulan sesudahnya | intro_offer=True
+spotify,id,student,29900.0,IDR,yes_law,0.95,PREMIUM_STANDARD_STUDENT: Rp 29.900/bulan sesudahnya | intro_offer=True
+spotify,th,individual,149.0,THB,yes_law,0.95,PREMIUM_INDIVIDUAL: ฿149/เดือนหลังจากนั้น | intro_offer=True
+spotify,th,student,79.0,THB,yes_law,0.95,PREMIUM_STUDENT: ฿79/เดือนหลังจากนั้น | intro_offer=True
+spotify,th,duo,209.0,THB,yes_law,0.95,PREMIUM_DUO: ฿209/เดือนหลังจากนั้น | intro_offer=True
+spotify,th,family,249.0,THB,yes_law,0.95,PREMIUM_FAMILY: ฿249/เดือนหลังจากนั้น | intro_offer=True
+spotify,au,individual,15.99,AUD,yes_law,0.95,PREMIUM_INDIVIDUAL: $15.99/month after | intro_offer=True
+spotify,au,student,7.99,AUD,yes_law,0.95,PREMIUM_STUDENT: $7.99/month after | intro_offer=True
+spotify,au,duo,22.99,AUD,yes_law,0.95,PREMIUM_DUO: $22.99 / month | intro_offer=False
+spotify,au,family,27.99,AUD,yes_law,0.95,PREMIUM_FAMILY: $27.99 / month | intro_offer=False
+spotify,nz,individual,20.99,NZD,yes_law,0.95,PREMIUM_INDIVIDUAL: $20.99/month after | intro_offer=True
+spotify,nz,student,10.49,NZD,yes_law,0.95,PREMIUM_STUDENT: $10.49/month after | intro_offer=True
+spotify,nz,duo,28.99,NZD,yes_law,0.95,PREMIUM_DUO: $28.99 / month | intro_offer=False
+spotify,nz,family,33.99,NZD,yes_law,0.95,PREMIUM_FAMILY: $33.99 / month | intro_offer=False
+ytpremium,us,individual,15.99,USD,yes_stated,0.95,Monthly: $15.99​/month
+ytpremium,us,family,26.99,USD,yes_stated,0.95,Monthly: $26.99​/month
+ytpremium,us,student,8.99,USD,yes_stated,0.95,Monthly: $8.99​/month
+ytpremium,us,premium_lite,8.99,USD,yes_stated,0.95,Monthly: $8.99​/month
+ytpremium,ca,individual,12.99,CAD,yes_stated,0.95,Monthly: CA$12.99​/month
+ytpremium,ca,family,22.99,CAD,yes_stated,0.95,Monthly: CA$22.99​/month
+ytpremium,ca,student,7.99,CAD,yes_stated,0.95,Monthly: CA$7.99​/month
+ytpremium,mx,individual,159.0,MXN,yes_stated,0.95,Monthly: MX$159.00​/month
+ytpremium,mx,family,319.0,MXN,yes_stated,0.95,Monthly: MX$319.00​/month
+ytpremium,mx,student,99.0,MXN,yes_stated,0.95,Monthly: MX$99.00​/month
+ytpremium,br,individual,26.9,BRL,yes_stated,0.95,Monthly: R$26.90​/month
+ytpremium,br,family,53.9,BRL,yes_stated,0.95,Monthly: R$53.90​/month
+ytpremium,br,student,16.9,BRL,yes_stated,0.95,Monthly: R$16.90​/month
+ytpremium,br,premium_lite,16.9,BRL,yes_stated,0.95,Monthly: R$16.90​/month
+ytpremium,ar,individual,4499.0,ARS,yes_stated,0.95,"Monthly: ARS 4,499.00​/month"
+ytpremium,ar,family,10299.0,ARS,yes_stated,0.95,"Monthly: ARS 10,299.00​/month"
+ytpremium,ar,two_person,6699.0,ARS,yes_stated,0.95,"Monthly: ARS 6,699.00​/month"
+ytpremium,ar,premium_lite,2699.0,ARS,yes_stated,0.95,"Monthly: ARS 2,699.00​/month"
+ytpremium,cl,individual,5500.0,CLP,yes_stated,0.95,"Monthly: CLP 5,500​/month"
+ytpremium,cl,family,11000.0,CLP,yes_stated,0.95,"Monthly: CLP 11,000​/month"
+ytpremium,cl,student,3450.0,CLP,yes_stated,0.95,"Monthly: CLP 3,450​/month"
+ytpremium,co,individual,23900.0,COP,yes_stated,0.95,"Monthly: COP 23,900​/month"
+ytpremium,co,family,47900.0,COP,yes_stated,0.95,"Monthly: COP 47,900​/month"
+ytpremium,co,student,15500.0,COP,yes_stated,0.95,"Monthly: COP 15,500​/month"
+ytpremium,co,premium_lite,13900.0,COP,yes_stated,0.95,"Monthly: COP 13,900​/month"
+ytpremium,gb,individual,12.99,GBP,yes_stated,0.95,Monthly: £12.99​/month
+ytpremium,gb,family,19.99,GBP,yes_stated,0.95,Monthly: £19.99​/month
+ytpremium,gb,student,7.99,GBP,yes_stated,0.95,Monthly: £7.99​/month
+ytpremium,gb,premium_lite,7.99,GBP,yes_stated,0.95,Monthly: £7.99​/month
+ytpremium,de,individual,14.99,EUR,yes_stated,0.95,Monthly: €14.99​/month
+ytpremium,de,family,27.99,EUR,yes_stated,0.95,Monthly: €27.99​/month
+ytpremium,de,student,8.99,EUR,yes_stated,0.95,Monthly: €8.99​/month
+ytpremium,de,premium_lite,7.99,EUR,yes_stated,0.95,Monthly: €7.99​/month
+ytpremium,fr,individual,12.99,EUR,yes_stated,0.95,Monthly: €12.99​/month
+ytpremium,fr,family,29.99,EUR,yes_stated,0.95,Monthly: €29.99​/month
+ytpremium,fr,two_person,19.99,EUR,yes_stated,0.95,Monthly: €19.99​/month
+ytpremium,fr,student,7.99,EUR,yes_stated,0.95,Monthly: €7.99​/month
+ytpremium,fr,premium_lite,7.99,EUR,yes_stated,0.95,Monthly: €7.99​/month
+ytpremium,es,individual,15.99,EUR,yes_stated,0.95,Monthly: €15.99​/month
+ytpremium,es,family,29.99,EUR,yes_stated,0.95,Monthly: €29.99​/month
+ytpremium,es,student,10.49,EUR,yes_stated,0.95,Monthly: €10.49​/month
+ytpremium,es,premium_lite,8.99,EUR,yes_stated,0.95,Monthly: €8.99​/month
+ytpremium,it,individual,15.99,EUR,yes_stated,0.95,Monthly: €15.99​/month
+ytpremium,it,family,29.99,EUR,yes_stated,0.95,Monthly: €29.99​/month
+ytpremium,it,student,10.49,EUR,yes_stated,0.95,Monthly: €10.49​/month
+ytpremium,it,premium_lite,8.99,EUR,yes_stated,0.95,Monthly: €8.99​/month
+ytpremium,nl,individual,15.99,EUR,yes_stated,0.95,Monthly: €15.99​/month
+ytpremium,nl,family,29.99,EUR,yes_stated,0.95,Monthly: €29.99​/month
+ytpremium,nl,student,10.99,EUR,yes_stated,0.95,Monthly: €10.99​/month
+ytpremium,nl,premium_lite,8.99,EUR,yes_stated,0.95,Monthly: €8.99​/month
+ytpremium,pl,individual,29.99,PLN,yes_stated,0.95,Monthly: PLN 29.99​/month
+ytpremium,pl,family,59.99,PLN,yes_stated,0.95,Monthly: PLN 59.99​/month
+ytpremium,pl,student,18.99,PLN,yes_stated,0.95,Monthly: PLN 18.99​/month
+ytpremium,pl,premium_lite,17.99,PLN,yes_stated,0.95,Monthly: PLN 17.99​/month
+ytpremium,se,individual,169.0,SEK,yes_stated,0.95,Monthly: SEK 169.00​/month
+ytpremium,se,family,309.0,SEK,yes_stated,0.95,Monthly: SEK 309.00​/month
+ytpremium,se,student,109.0,SEK,yes_stated,0.95,Monthly: SEK 109.00​/month
+ytpremium,se,premium_lite,99.0,SEK,yes_stated,0.95,Monthly: SEK 99.00​/month
+ytpremium,ch,individual,17.9,CHF,yes_stated,0.95,Monthly: CHF 17.90​/month
+ytpremium,ch,family,33.9,CHF,yes_stated,0.95,Monthly: CHF 33.90​/month
+ytpremium,ch,student,11.9,CHF,yes_stated,0.95,Monthly: CHF 11.90​/month
+ytpremium,ch,premium_lite,10.9,CHF,yes_stated,0.95,Monthly: CHF 10.90​/month
+ytpremium,ro,individual,32.0,RON,yes_stated,0.95,Monthly: RON 32.00​/month
+ytpremium,ro,family,62.0,RON,yes_stated,0.95,Monthly: RON 62.00​/month
+ytpremium,ro,student,20.0,RON,yes_stated,0.95,Monthly: RON 20.00​/month
+ytpremium,ro,premium_lite,19.0,RON,yes_stated,0.95,Monthly: RON 19.00​/month
+ytpremium,hu,individual,2690.0,HUF,yes_stated,0.95,"Monthly: HUF 2,690​/month"
+ytpremium,hu,family,5390.0,HUF,yes_stated,0.95,"Monthly: HUF 5,390​/month"
+ytpremium,hu,student,1690.0,HUF,yes_stated,0.95,"Monthly: HUF 1,690​/month"
+ytpremium,hu,premium_lite,1590.0,HUF,yes_stated,0.95,"Monthly: HUF 1,590​/month"
+ytpremium,in,individual,149.0,INR,yes_stated,0.8,Prepaid or monthly: Starts at ₹149.00​/month
+ytpremium,in,family,299.0,INR,yes_stated,0.95,Monthly: ₹299.00​/month
+ytpremium,in,two_person,219.0,INR,yes_stated,0.95,Monthly: ₹219.00​/month
+ytpremium,in,student,89.0,INR,yes_stated,0.95,Monthly: ₹89.00​/month
+ytpremium,in,premium_lite,89.0,INR,yes_stated,0.95,Monthly: ₹89.00​/month
+ytpremium,jp,individual,1280.0,JPY,yes_stated,0.95,"Monthly: ¥1,280​/month"
+ytpremium,jp,family,2280.0,JPY,yes_stated,0.95,"Monthly: ¥2,280​/month"
+ytpremium,jp,student,780.0,JPY,yes_stated,0.95,Monthly: ¥780​/month
+ytpremium,kr,premium_lite,8500.0,KRW,yes_stated,0.95,"Monthly: ₩8,500​/month"
+ytpremium,id,individual,69000.0,IDR,yes_stated,0.95,"Monthly: IDR 69,000​/month"
+ytpremium,id,family,139000.0,IDR,yes_stated,0.95,"Monthly: IDR 139,000​/month"
+ytpremium,id,student,41500.0,IDR,yes_stated,0.95,"Monthly: IDR 41,500​/month"
+ytpremium,id,premium_lite,39900.0,IDR,yes_stated,0.95,"Monthly: IDR 39,900​/month"
+ytpremium,sg,individual,15.98,SGD,yes_stated,0.95,Monthly: SGD 15.98​/month
+ytpremium,sg,family,31.98,SGD,yes_stated,0.95,Monthly: SGD 31.98​/month
+ytpremium,sg,student,9.98,SGD,yes_stated,0.95,Monthly: SGD 9.98​/month
+ytpremium,sg,premium_lite,8.98,SGD,yes_stated,0.95,Monthly: SGD 8.98​/month
+ytpremium,th,individual,199.0,THB,yes_stated,0.95,Monthly: THB 199.00​/month
+ytpremium,th,family,399.0,THB,yes_stated,0.95,Monthly: THB 399.00​/month
+ytpremium,th,student,129.0,THB,yes_stated,0.95,Monthly: THB 129.00​/month
+ytpremium,th,premium_lite,119.0,THB,yes_stated,0.95,Monthly: THB 119.00​/month
+ytpremium,il,individual,29.9,ILS,yes_stated,0.95,Monthly: ₪29.90​/month
+ytpremium,il,family,54.9,ILS,yes_stated,0.95,Monthly: ₪54.90​/month
+ytpremium,il,student,18.9,ILS,yes_stated,0.95,Monthly: ₪18.90​/month
+ytpremium,il,premium_lite,16.9,ILS,yes_stated,0.95,Monthly: ₪16.90​/month
+ytpremium,au,individual,16.99,AUD,yes_stated,0.95,Monthly: $16.99​/month
+ytpremium,au,family,39.99,AUD,yes_stated,0.95,Monthly: $39.99​/month
+ytpremium,au,two_person,25.99,AUD,yes_stated,0.95,Monthly: $25.99​/month
+ytpremium,au,student,10.49,AUD,yes_stated,0.95,Monthly: $10.49​/month
+ytpremium,au,premium_lite,8.99,AUD,yes_stated,0.95,Monthly: $8.99​/month
+ytpremium,nz,individual,22.99,NZD,yes_stated,0.95,Monthly: $22.99​/month
+ytpremium,nz,family,39.99,NZD,yes_stated,0.95,Monthly: $39.99​/month
+ytpremium,nz,student,13.99,NZD,yes_stated,0.95,Monthly: $13.99​/month
+ytpremium,nz,premium_lite,13.99,NZD,yes_stated,0.95,Monthly: $13.99​/month
+deezer,us,premium,11.99,USD,no_custom,0.9,ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then $11.99/month | Try for free | Learn more | Stu
+deezer,us,student,5.99,USD,no_custom,0.9,rn more | Student discount | Best value | Student | 1 account | 1 month free | then $5.99/month | Try for free | Learn more | Duo
+deezer,us,duo,15.99,USD,no_custom,0.9,$5.99/month | Try for free | Learn more | Duo | 2 accounts | 1 month free | then $15.99/month | Try for free | Learn more | Fam
+deezer,us,family,19.99,USD,no_custom,0.9,15.99/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then $19.99/month | Try for free | Learn more | Ann
+deezer,mx,premium,139.0,MXN,yes_law,0.9,ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then MXN 139.00/month | Try for free | Learn more | Stu
+deezer,mx,student,65.0,MXN,yes_law,0.9,rn more | Student discount | Best value | Student | 1 account | 1 month free | then MXN 65.00/month | Try for free | Learn more | Fam
+deezer,mx,family,239.0,MXN,yes_law,0.9,65.00/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then MXN 239.00/month | Try for free | Learn more | Ann
+deezer,br,premium,24.9,BRL,yes_law,0.9,"ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then R$ 24,90/month | Try for free | Learn more | Stu"
+deezer,br,student,10.9,BRL,yes_law,0.9,"rn more | Student discount | Best value | Student | 1 account | 1 month free | then R$ 10,90/month | Try for free | Learn more | Duo"
+deezer,br,duo,32.9,BRL,yes_law,0.9,"10,90/month | Try for free | Learn more | Duo | 2 accounts | 1 month free | then R$ 32,90/month | Try for free | Learn more | Fam"
+deezer,br,family,39.9,BRL,yes_law,0.9,"32,90/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then R$ 39,90/month | Try for free | Learn more | Ann"
+deezer,ar,premium,2499.0,ARS,unknown,0.9,"ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then Arg$2.499,00/month | Try for free | Learn more | Stu"
+deezer,ar,student,1299.0,ARS,unknown,0.9,"rn more | Student discount | Best value | Student | 1 account | 1 month free | then Arg$1.299,00/month | Try for free | Learn more | Fam"
+deezer,ar,family,4199.0,ARS,unknown,0.9,"99,00/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then Arg$4.199,00/month | Try for free | Learn more | Ann"
+deezer,cl,premium,4950.0,CLP,yes_law,0.9,ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then CLP 4.950/month | Try for free | Learn more | Stu
+deezer,cl,student,2300.0,CLP,yes_law,0.9,rn more | Student discount | Best value | Student | 1 account | 1 month free | then CLP 2.300/month | Try for free | Learn more | Fam
+deezer,cl,family,8390.0,CLP,yes_law,0.9,2.300/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then CLP 8.390/month | Try for free | Learn more | Ann
+deezer,co,premium,19500.0,COP,yes_law,0.9,ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then Col$19.500/month | Try for free | Learn more | Stu
+deezer,co,student,8450.0,COP,yes_law,0.9,rn more | Student discount | Best value | Student | 1 account | 1 month free | then Col$8.450/month | Try for free | Learn more | Fam
+deezer,co,family,31000.0,COP,yes_law,0.9,8.450/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then Col$31.000/month | Try for free | Learn more | Ann
+deezer,gb,premium,11.99,GBP,yes_law,0.9,ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then £11.99/month | Try for free | Learn more | Stu
+deezer,gb,student,5.99,GBP,yes_law,0.9,rn more | Student discount | Best value | Student | 1 account | 1 month free | then £5.99/month | Try for free | Learn more | Duo
+deezer,gb,duo,15.99,GBP,yes_law,0.9,£5.99/month | Try for free | Learn more | Duo | 2 accounts | 1 month free | then £15.99/month | Try for free | Learn more | Fam
+deezer,gb,family,19.99,GBP,yes_law,0.9,15.99/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then £19.99/month | Try for free | Learn more | Ann
+deezer,de,premium,11.99,EUR,yes_law,0.9,"ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then 11,99 €/month | Try for free | Learn more | Stu"
+deezer,de,student,5.99,EUR,yes_law,0.9,"rn more | Student discount | Best value | Student | 1 account | 1 month free | then 5,99 €/month | Try for free | Learn more | Duo"
+deezer,de,duo,15.99,EUR,yes_law,0.9,",99 €/month | Try for free | Learn more | Duo | 2 accounts | 1 month free | then 15,99 €/month | Try for free | Learn more | Fam"
+deezer,de,family,19.99,EUR,yes_law,0.9,",99 €/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then 19,99 €/month | Try for free | Learn more | Ann"
+deezer,fr,premium,11.99,EUR,yes_law,0.9,"r trial ends. | Monthly | Annual | Deal | Premium | 1 account | 1 month | 2 months free | then 11,99 €/month | Try for free | Learn more | Stu"
+deezer,fr,duo,15.99,EUR,yes_law,0.9,",99 €/month | Try for free | Learn more | Duo | 2 accounts | 1 month free | then 15,99 €/month | Try for free | Learn more | Fam"
+deezer,es,premium,11.99,EUR,yes_law,0.9,"ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then 11,99 €/month | Try for free | Learn more | Stu"
+deezer,es,student,5.99,EUR,yes_law,0.9,"rn more | Student discount | Best value | Student | 1 account | 1 month free | then 5,99 €/month | Try for free | Learn more | Duo"
+deezer,es,duo,15.99,EUR,yes_law,0.9,",99 €/month | Try for free | Learn more | Duo | 2 accounts | 1 month free | then 15,99 €/month | Try for free | Learn more | Fam"
+deezer,es,family,19.99,EUR,yes_law,0.9,",99 €/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then 19,99 €/month | Try for free | Learn more | Ann"
+deezer,it,premium,11.99,EUR,yes_law,0.9,"ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then  €11,99/month | Try for free | Learn more | Stu"
+deezer,it,student,5.99,EUR,yes_law,0.9,"rn more | Student discount | Best value | Student | 1 account | 1 month free | then  €5,99/month | Try for free | Learn more | Duo"
+deezer,it,duo,15.99,EUR,yes_law,0.9,"€5,99/month | Try for free | Learn more | Duo | 2 accounts | 1 month free | then  €15,99/month | Try for free | Learn more | Fam"
+deezer,it,family,19.99,EUR,yes_law,0.9,"15,99/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then  €19,99/month | Try for free | Learn more | Ann"
+deezer,nl,premium,11.99,EUR,yes_law,0.9,"ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then € 11,99/month | Try for free | Learn more | Stu"
+deezer,nl,student,5.99,EUR,yes_law,0.9,"rn more | Student discount | Best value | Student | 1 account | 1 month free | then € 5,99/month | Try for free | Learn more | Duo"
+deezer,nl,duo,15.99,EUR,yes_law,0.9," 5,99/month | Try for free | Learn more | Duo | 2 accounts | 1 month free | then € 15,99/month | Try for free | Learn more | Fam"
+deezer,nl,family,19.99,EUR,yes_law,0.9,"15,99/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then € 19,99/month | Try for free | Learn more | Ann"
+deezer,pl,premium,23.99,PLN,yes_law,0.9,"ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then 23,99 zł/month | Try for free | Learn more | Stu"
+deezer,pl,student,10.99,PLN,yes_law,0.9,"rn more | Student discount | Best value | Student | 1 account | 1 month free | then 10,99 zł/month | Try for free | Learn more | Fam"
+deezer,pl,family,39.99,PLN,yes_law,0.9,"99 zł/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then 39,99 zł/month | Try for free | Learn more | Ann"
+deezer,se,premium,119.0,SEK,yes_law,0.9,ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then 119 kr/month | Try for free | Learn more | Stu
+deezer,se,student,59.0,SEK,yes_law,0.9,rn more | Student discount | Best value | Student | 1 account | 1 month free | then 59 kr/month | Try for free | Learn more | Duo
+deezer,se,duo,159.0,SEK,yes_law,0.9,59 kr/month | Try for free | Learn more | Duo | 2 accounts | 1 month free | then 159 kr/month | Try for free | Learn more | Fam
+deezer,se,family,209.0,SEK,yes_law,0.9,59 kr/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then 209 kr/month | Try for free | Learn more | Ann
+deezer,ch,premium,14.95,CHF,yes_law,0.9,ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then CHF 14.95/month | Try for free | Learn more | Stu
+deezer,ch,student,7.95,CHF,yes_law,0.9,rn more | Student discount | Best value | Student | 1 account | 1 month free | then CHF 7.95/month | Try for free | Learn more | Duo
+deezer,ch,duo,18.95,CHF,yes_law,0.9, 7.95/month | Try for free | Learn more | Duo | 2 accounts | 1 month free | then CHF 18.95/month | Try for free | Learn more | Fam
+deezer,ch,family,22.95,CHF,yes_law,0.9,18.95/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then CHF 22.95/month | Try for free | Learn more | Ann
+deezer,hu,premium,1799.0,HUF,yes_law,0.9,ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then 1.799 Ft/month | Try for free | Learn more | Stu
+deezer,hu,student,829.0,HUF,yes_law,0.9,rn more | Student discount | Best value | Student | 1 account | 1 month free | then 829 Ft/month | Try for free | Learn more | Fam
+deezer,hu,family,2999.0,HUF,yes_law,0.9,29 Ft/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then 2.999 Ft/month | Try for free | Learn more | Ann
+deezer,jp,premium,1280.0,JPY,yes_law,0.9,"ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then 1,280円/month | Try for free | Learn more | Duo"
+deezer,jp,duo,1680.0,JPY,yes_law,0.9,",280円/month | Try for free | Learn more | Duo | 2 accounts | 1 month free | then 1,680円/month | Try for free | Learn more | Fam"
+deezer,jp,family,1980.0,JPY,yes_law,0.9,",680円/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then 1,980円/month | Try for free | Learn more | Ann"
+deezer,sg,premium,11.99,SGD,yes_law,0.9,ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then US$11.99/month | Try for free | Learn more | Fam
+deezer,sg,family,19.99,SGD,yes_law,0.9,11.99/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then US$19.99/month | Try for free | Learn more | Ann
+deezer,au,premium,13.99,AUD,yes_law,0.9,ore your trial ends. | Monthly | Annual | Premium | 1 account | 1 month free | then AU$13.99/month | Try for free | Learn more | Stu
+deezer,au,student,6.99,AUD,yes_law,0.9,rn more | Student discount | Best value | Student | 1 account | 1 month free | then AU$6.99/month | Try for free | Learn more | Duo
+deezer,au,duo,17.99,AUD,yes_law,0.9,$6.99/month | Try for free | Learn more | Duo | 2 accounts | 1 month free | then AU$17.99/month | Try for free | Learn more | Fam
+deezer,au,family,21.99,AUD,yes_law,0.9,17.99/month | Try for free | Learn more | Family | 6 accounts | 1 month free | then AU$21.99/month | Try for free | Learn more | Ann
+tidal,us,individual,11.99,USD,no_stated,0.9, | Press play on the perfect TIDAL plan | Individual | Made for 1 person | $11.99 | / month | + applicable taxes | Powerf
+tidal,us,family,19.99,USD,no_stated,0.9,ists | Student plan available for $6.99 | Family | For up to 6 members | $19.99 | / month | + applicable taxes | Music 
+tidal,br,individual,23.9,BRL,yes_law,0.9,"ntrar | Dê play no plano TIDAL perfeito | Individual | Para 1 pessoa | R$23.90 | / mês | Som poderoso, do jeito que vo"
+tidal,br,family,40.9,BRL,yes_law,0.9, | Plano Student disponível por R$12.90 | Family | Até 6 membros | R$40.90 | / mês | Música para toda a família | 
+tidal,gb,individual,12.99,GBP,yes_law,0.9," | Press play on the perfect TIDAL plan | Individual | Made for 1 person | £12.99 | / month | Powerful sound, on your ter"
+tidal,gb,family,21.99,GBP,yes_law,0.9,ists | Student plan available for £5.99 | Family | For up to 6 members | £21.99 | / month | Music for the entire family
+tidal,de,individual,12.99,EUR,yes_law,0.9,"mi play sul piano TIDAL perfetto per te | Individual | Per 1 persona | 12.99 € | / mese | La potenza del suono, come l"
+tidal,de,family,21.99,EUR,yes_law,0.9,ve | Piano Student disponibile a 6.99 € | Family | Fino a 6 membri | 21.99 € | / mese | Musica per tutta la famiglia
+tidal,fr,individual,12.14,EUR,yes_law,0.9," | Press play on the perfect TIDAL plan | Individual | Made for 1 person | 12.14 € | / month | Powerful sound, on your ter"
+tidal,fr,family,21.24,EUR,yes_law,0.9,sts | Student plan available for 6.99 € | Family | For up to 6 members | 21.24 € | / month | Music for the entire family
+tidal,es,individual,11.99,EUR,no_stated,0.9,e al Play con tu plan de TIDAL perfecto | Individual | Para 1 persona | 11.99 € | / mes | Potencia de sonido a tu medid
+tidal,es,family,19.99,EUR,no_stated,0.9,ve | Plan Student disponible por 6.49 € | Family | Hasta 6 miembros | 19.99 € | / mes | Música para toda la familia |
+tidal,it,individual,11.99,EUR,yes_law,0.9,"mi play sul piano TIDAL perfetto per te | Individual | Per 1 persona | 11.99 € | / mese | La potenza del suono, come l"
+tidal,it,family,19.99,EUR,yes_law,0.9,ve | Piano Student disponibile a 6.49 € | Family | Fino a 6 membri | 19.99 € | / mese | Musica per tutta la famiglia
+tidal,pl,individual,26.99,PLN,yes_law,0.9,"tóra idealnie spełni Twoje oczekiwania. | Individual | Dla 1 osoby | 26.99zł | / miesiąc | Wyraźne brzmienie, na Two"
+tidal,pl,family,45.99,PLN,yes_law,0.9,Subskrypcja Student dostępna za 14.49zł | Family | Do 6 członków | 45.99zł | / miesiąc | Muzyka dla całej rodziny 
+applemusic,us,student,6.99,USD,no_custom,0.85,"commendations, and playlists | Try it free | 2 | Student | Extra savings at just 									$6.99/month, first month free for 									new subscribers. | Special pricing for verified stud"
+applemusic,us,individual,11.99,USD,no_custom,0.85,"| Choose the plan | that’s right for you. | No commitment. Cancel anytime. | Individual | $11.99/month, | first month free for new subscribers. | Over 100 million songs, ad‑free and avai"
+applemusic,us,family,19.99,USD,no_custom,0.85,"| Works on iOS, Android, Windows, Sonos, smart TVs, and more | Try it free | * | Family | $19.99/month, one month free for new subscribers. | Access to everything in the Individual Plan "
+applemusic,ca,student,5.99,CAD,no_custom,0.85,"ecommendations and playlists | Try it free | 2 | Student | Extra savings at just 									$5.99/month, first month free for 									new subscribers. | Special pricing for verified stud"
+applemusic,ca,individual,11.99,CAD,no_custom,0.85,"| Choose the plan | that’s right for you. | No commitment. Cancel anytime. | Individual | $11.99/month, | first month free for new subscribers. | Over 100 million songs, ad‑free and avai"
+applemusic,ca,family,19.99,CAD,no_custom,0.85," | Works on iOS, Android, Windows, Sonos, smart TVs and more | Try it free | * | Family | $19.99/month, one month free for new subscribers. | Access to everything in the Individual Plan "
+applemusic,mx,student,75.0,MXN,yes_law,0.85,nes y playlists | Pruébalo gratis | 5 | Estudiantes | Grandes ahorros con un plan de sólo $75 al mes. | Primer mes gratis para nuevas suscripciones. | Precios especiales para estudian
+applemusic,mx,individual,139.0,MXN,yes_law,0.85, el plan | que más te conviene. | Sin compromisos. Cancela cuando quieras. | Individual | $139 al mes. | Primer mes gratis para nuevas suscripciones. | Más de 100 millones de canciones
+applemusic,mx,family,239.0,MXN,yes_law,0.85,"con iOS, Android, Windows, Sonos, smart TV y mucho más | Pruébalo gratis | * | Familiar | $239 al mes. | Un mes gratis para nuevas suscripciones. | Acceso a todo lo que incluye el plan"
+applemusic,cl,student,2690.0,CLP,yes_law,0.85,nes y playlists | Pruébalo gratis | 3 | Estudiantes | Grandes ahorros con un plan de sólo $2.690 al mes. | Primer mes gratis para nuevas suscripciones. | Precios especiales para estudian
+applemusic,cl,individual,4990.0,CLP,yes_law,0.85, el plan | que más te conviene. | Sin compromisos. Cancela cuando quieras. | Individual | $4.990 al mes. | Primer mes gratis para nuevas suscripciones. | Más de 100 millones de canciones
+applemusic,cl,family,8290.0,CLP,yes_law,0.85,"con iOS, Android, Windows, Sonos, smart TV y mucho más | Pruébalo gratis | * | Familiar | $8.290 al mes. | Un mes gratis para nuevas suscripciones. | Acceso a todo lo que incluye el plan"
+applemusic,co,student,9900.0,COP,yes_law,0.85,nes y playlists | Pruébalo gratis | 4 | Estudiantes | Grandes ahorros con un plan de sólo $9.900 al mes. | Primer mes gratis para nuevas suscripciones. | Precios especiales para estudian
+applemusic,co,individual,18500.0,COP,yes_law,0.85, el plan | que más te conviene. | Sin compromisos. Cancela cuando quieras. | Individual | $18.500 al mes. | Primer mes gratis para nuevas suscripciones. | Más de 100 millones de canciones
+applemusic,co,family,30500.0,COP,yes_law,0.85,"con iOS, Android, Windows, Sonos, smart TV y mucho más | Pruébalo gratis | * | Familiar | $30.500 al mes. | Un mes gratis para nuevas suscripciones. | Acceso a todo lo que incluye el plan"
+applemusic,gb,student,5.99,GBP,yes_law,0.85,"ecommendations and playlists | Try it free | 3 | Student | Extra savings at just 									£5.99/month, first month free 									for new subscribers. | Special pricing for verified stud"
+applemusic,gb,individual,11.99,GBP,yes_law,0.85,"| Choose the plan | that’s right for you. | No commitment. Cancel anytime. | Individual | £11.99/month, | first month free for new subscribers. | Over 100 million songs, ad‑free and avai"
+applemusic,gb,family,19.99,GBP,yes_law,0.85," | Works on iOS, Android, Windows, Sonos, smart TVs and more | Try it free | * | Family | £19.99/month, one month free for new subscribers. | Access to everything in the Individual Plan "
+applemusic,de,student,6.99,EUR,yes_law,0.85,"n und Playlists | Kostenlos testen | 3 | Studie­rende | Noch mehr sparen bei nur 									6,99 €/Monat, erster Monat kosten­los 									für neue Abonnent:innen. | Sonderkonditionen für "
+applemusic,de,individual,11.99,EUR,yes_law,0.85,", das am | besten zu dir passt. | Ohne Verpflichtung. Jederzeit kündbar. | Einzelperson | 11,99 €/Monat, | erster Monat kosten­los für neue Abonnent:innen. | Über 100 Millionen Songs, wer"
+applemusic,de,family,19.99,EUR,yes_law,0.85,"t mit iOS, Android, Windows, Sonos, Smart TVs und mehr | Kostenlos testen | * | Familie | 19,99 €/Monat, einen Monat kosten­los für neue Abonnent:innen. | Gleicher Zugang zu allem, wie im"
+applemusic,fr,student,6.99,EUR,yes_law,0.85,"ations et playlists | Essai gratuit | 3 | Étudiant | Plus d’économies, seulement 									6,99 €/mois, premier mois gratuit 									pour les nouveaux abonne­ments. | Tarif préférentiel "
+applemusic,fr,individual,11.99,EUR,yes_law,0.85,"qui vous convient. | Sans enga­gement. Résiliation possible à tout moment. | Individuel | 11,99 €/mois, | premier mois gratuit pour les nouveaux abonne­ments. | Plus de 100 millions de mo"
+applemusic,fr,family,19.99,EUR,yes_law,0.85,"ur iOS, Android, Windows, Sonos, smart TV et plus encore | Essai gratuit | * | Familial | 19,99 €/mois, 1 mois gratuit pour les nouveaux abonne­ments. | Accès à tout ce que propose l’abon"
+applemusic,es,student,6.99,EUR,yes_law,0.85,"playlists propias | Probar gratis | 3 | Estudiante | Ahorra más y suscríbete por 									6,99 € al mes. Primer mes gratis 									para nuevas suscripciones. | Descuento especial para e"
+applemusic,es,individual,11.99,EUR,yes_law,0.85,"lige el plan | que prefieras. | Sin permanencia. | Cancela cuando quieras. | Individual | 11,99 € al mes. | Primer mes gratis para nuevas suscripciones. | Más de 100 millones de canciones"
+applemusic,es,family,19.99,EUR,yes_law,0.85,"onos, televisores inteligentes y muchos más dispositivos | Probar gratis | * | Familiar | 19,99 € al mes. Un mes gratis para nuevas suscripciones. | Acceso a todo lo que incluye el plan i"
+applemusic,it,student,6.99,EUR,yes_law,0.85,"menti e le sue playlist | Prova gratis | 3 | Studenti | Risparmia ancora di più: 									€ 6,99 al mese; primo mese gratis per i nuovi 									abbonamenti. | Prezzi speciali per chi st"
+applemusic,it,individual,11.99,EUR,yes_law,0.85,"gli il piano | giusto per te. | Nessun impegno: puoi disdire quando vuoi. | Individuale | € 11,99 al mese; | primo mese gratis per i nuovi abbonamenti. | Più di 100 milioni di canzoni sen"
+applemusic,it,family,19.99,EUR,yes_law,0.85,"Android, Windows, dispositivi Sonos, smart TV, e non solo | Prova gratis | * | Famiglia | € 19,99 al mese; primo mese gratis per i nuovi 									abbonamenti. | Tutti i vantaggi del piano"
+applemusic,nl,student,6.99,EUR,yes_law,0.85,"evelingen en playlists | Probeer het gratis | 3 | Student | Extra voordelig voor 									€ 6,99/maand, eerste maand gratis voor nieuwe 									abonnees. | Speciale prijzen voor student"
+applemusic,nl,individual,11.99,EUR,yes_law,0.85,"nnement dat bij je past. | Geen verplichtingen. Opzeggen wanneer je wilt. | Individueel | € 11,99/maand, | eerste maand gratis voor nieuwe abonnees. | Meer dan 100 miljoen nummers, zonder"
+applemusic,nl,family,19.99,EUR,yes_law,0.85,"kt op iOS, Android, Windows, Sonos, smart‑tv’s en meer | Probeer het gratis | * | Gezin | € 19,99/maand, een maand gratis voor nieuwe 									abonnees. | Toegang tot alles in het Individ"
+applemusic,pl,student,14.49,PLN,yes_law,0.85,"innymi | Wypróbuj bezpłatnie | * | Plan studencki | Dodatkowa oszczędność z ceną 									14,49 zł/miesiąc i pierwszym miesiącem gratis dla nowych 									subskrypcji. | Specjalne ceny dl"
+applemusic,pl,individual,26.99,PLN,yes_law,0.85,"ierz plan, który Ci pasuje. | Bez zobowiązań. Rezygnujesz, kiedy chcesz. | Indywidualny | 26,99 zł/miesiąc, | pierwszy miesiąc bezpłatnie dla nowych subskrypcji. | Ponad 100 milionów piose"
+applemusic,pl,family,45.99,PLN,yes_law,0.85,"| Apple TV w pakiecie | bez dodatkowych opłat | Wypróbuj bezpłatnie | 4 | Plan rodzinny | 45,99 zł/miesiąc i pierwszy miesiąc gratis dla nowych 									subskrypcji. | Dostęp do wszystkich"
+applemusic,se,student,69.0,SEK,yes_law,0.85,"ationer och egna spellistor | Prova gratis | 3 | Student | Spara stort för bara  									69 kr/månad, första månaden är gratis när du tecknar ett nytt 									abonnemang. | Specialpri"
+applemusic,se,individual,119.0,SEK,yes_law,0.85,"et abonnemang | som passar dig. | Ingen bindningstid. Avsluta när du vill. | Personligt | 119 kr/månad, första månaden är gratis när du tecknar ett nytt abonnemang. | Över 100 miljoner l"
+applemusic,se,family,209.0,SEK,yes_law,0.85,"iOS, Android, Windows, Sonos, smarta tv-apparater med flera | Prova gratis | * | Familj | 209 kr/månad, en månad gratis när du tecknar ett nytt 									abonnemang. | Samma innehåll som "
+applemusic,ch,student,8.9,CHF,yes_law,0.85,"n und Playlists | Kostenlos testen | 3 | Studie­rende | Noch mehr sparen bei nur 									CHF 8.90/Monat, den ersten Monat gibt es kosten­los für neue 									Abonnent:innen. | Sonderkond"
+applemusic,ch,individual,14.9,CHF,yes_law,0.85,", das am | besten zu dir passt. | Ohne Verpflichtung. Jederzeit kündbar. | Einzelperson | CHF 14.90/Monat, | erster Monat kosten­los für neue Abonnent:innen. | Über 100 Millionen Songs, wer"
+applemusic,ch,family,24.9,CHF,yes_law,0.85,"t mit iOS, Android, Windows, Sonos, Smart TVs und mehr | Kostenlos testen | * | Familie | CHF 24.90/Monat, einen Monat kosten­los für neue 									Abonnent:innen. | Gleicher Zugang zu alle"
+applemusic,hu,student,1190.0,HUF,yes_law,0.85,"évéken használható | Próbáld ki ingyen | * | Diák | Extra megtakarítás mindössze 									1190 Ft/hó áron, az első hónap ingyen az új 									 										előfizetőknek. | Egyedi árazás az"
+applemusic,hu,individual,2190.0,HUF,yes_law,0.85,"tása | Válassz magadnak | előfizetést. | Nincs hűségidő, bármikor lemondhatod. | Egyéni | 2190 Ft/hó, az első hónap ingyenes az új előfizetőknek. | Több mint 100 millió dal reklámmentesen"
+applemusic,hu,family,3690.0,HUF,yes_law,0.85,"denhez az egyéni előfizetésben | Apple TV felár nélkül | Próbáld ki ingyen | 2 | Család | 3690 Ft/hó, egy hónap ingyen az új 									előfizetőknek. | Hozzáférés mindenhez az egyéni előfi"
+applemusic,in,student,69.0,INR,yes_law,0.85,"ecommendations and playlists | Try it free | 2 | Student | Extra savings at just 									₹69/month, first month free for new 									subscribers. | Special pricing for verified stud"
+applemusic,in,individual,139.0,INR,yes_law,0.85,"| Choose the plan | that’s right for you. | No commitment. Cancel anytime. | Individual | ₹139/month, | first month free for new subscribers. | Over 100 million songs, ad‑free and avai"
+applemusic,in,family,229.0,INR,yes_law,0.85," | Works on iOS, Android, Windows, Sonos, smart TVs and more | Try it free | * | Family | ₹229/month, one month free for new subscribers. | Access to everything in the Individual Plan "
+applemusic,kr,individual,8900.0,KRW,yes_law,0.85,"을 즐길 수 있는 | 더욱더 많은 곳. | 기기 설정하기 | ⁠ | 자신에게 맞는 | 요금제 선택하기. | 무약정으로 부담 없이. 해지는 언제든지. | 개인 | ₩8,900/월, 신규 구독자는 첫 1개월 무료. | 1억 곡 이상의 음악을 광고 없이 즐기고 기기에 내려받아 오프라인에서도 감상 가능 | 공간 음향 및 무손실 오디오 품질"
+applemusic,kr,family,13500.0,KRW,yes_law,0.85,"ic Classical 앱 무료 이용 | iOS, 안드로이드, Windows, Sonos, 스마트 TV 등에서도 이용 가능 | 무료 체험하기 | * | 가족 | ₩13,500/월, 신규 구독자는 1개월 무료. | 개인 요금제의 모든 혜택 이용 가능 | ‘가족 공유’를 통해 최대 5명과 공유 | 각자 자신만의 보관함, 추천 음악, 플레"
+applemusic,id,student,35000.0,IDR,yes_law,0.85,"tar putar mereka sendiri | Coba gratis | 2 | Pelajar | Lebih hemat dengan hanya  									Rp 35.000/bulan, bulan pertama gratis untuk pelanggan  									baru. | Harga khusus bagi mahasiswa"
+applemusic,id,individual,59000.0,IDR,yes_law,0.85," | Pilih paket yang tepat untuk Anda. | Tanpa komitmen. Batalkan kapan saja. | Individu | Rp 59.000/bulan, | bulan pertama gratis untuk pelanggan baru. | Lebih dari 100 juta lagu, tanpa ikl"
+applemusic,id,family,99000.0,IDR,yes_law,0.85,"gsi di iOS, Android, Windows, Sonos, smart TV, dan lainnya | Coba gratis | * | Keluarga | Rp 99.000/bulan, satu bulan gratis untuk pelanggan baru. | Akses ke semua fitur yang ada di Paket I"
+applemusic,sg,student,6.48,SGD,yes_law,0.85,"ecommendations and playlists | Try it free | 2 | Student | Extra savings at just 									S$6.48/month, first month free for new subscribers. | Special pricing for verified students | Ac"
+applemusic,sg,individual,11.98,SGD,yes_law,0.85,"oose the plan | that’s right for you. | No commitment. Cancel at any time. | Individual | S$11.98/month, | first month free for new subscribers. | Over 100 million songs, ad‑free and avai"
+applemusic,sg,family,20.98,SGD,yes_law,0.85," | Works on iOS, Android, Windows, Sonos, smart TVs and more | Try it free | * | Family | S$20.98/month, one month free for new subscribers. | Access to everything in the Individual Plan "
+applemusic,th,student,79.0,THB,yes_law,0.85,| เป็นของ | ตัวเอง | ลองใช้ฟรี | 2 | แบบนักศึกษา | ประหยัดเพิ่ม | มากขึ้น | ในราคาเพียง | ฿79/เดือน | และใช้ฟรี | ในเดือนแรก | สำหรับ | สมาชิกใหม่ | ราคาพิเศษสำหรับ | นักศึกษา | ที่ผ่
+applemusic,th,individual,149.0,THB,yes_law,0.85,ลือกแผนบริการ | ที่ใช่สำหรับคุณ | ไม่มีข้อผูกมัด | และจะยกเลิก | ตอนไหนก็ได้ | แบบบุคคล | ฿149/เดือน | และใช้ฟรี | ในเดือนแรก | สำหรับ | สมาชิกใหม่ | มากกว่า 100 ล้านเพลงแบบ | ไม่มีโฆษ
+applemusic,th,family,249.0,THB,yes_law,0.85,"iOS, Android, Windows, Sonos, | สมาร์ททีวี | และอีกมากมาย | ลองใช้ฟรี | * | แบบครอบครัว | ฿249/เดือน และ | ใช้ฟรี | 1 เดือน | สำหรับ | สมาชิกใหม่ | เข้าถึงทุกอย่าง | ในแผนบริการ | แบบบ"
+applemusic,au,student,7.99,AUD,yes_law,0.85,"ecommendations and playlists | Try it free | 2 | Student | Extra savings at just 									A$7.99 per month, first month free for 									new subscribers. | Special pricing for verified "
+applemusic,au,individual,14.99,AUD,yes_law,0.85,"oose the plan | that’s right for you. | No commitment. Cancel at any time. | Individual | A$14.99 per month, | first month free for new subscribers. | Over 100 million songs, ad‑free and "
+applemusic,au,family,23.99,AUD,yes_law,0.85," | Works on iOS, Android, Windows, Sonos, smart TVs and more | Try it free | * | Family | A$23.99 per month, one month free for new subscribers. | Access to everything in the Individual P"
+applemusic,nz,student,10.49,NZD,yes_law,0.85,"ecommendations and playlists | Try it free | 2 | Student | Extra savings at just 									NZ$10.49 per month, first month free for 									new subscribers. | Special pricing for verified "
+applemusic,nz,individual,18.49,NZD,yes_law,0.85,"oose the plan | that’s right for you. | No commitment. Cancel at any time. | Individual | NZ$18.49 per month, | first month free for new subscribers. | Over 100 million songs, ad‑free and "
+applemusic,nz,family,29.99,NZD,yes_law,0.85," | Works on iOS, Android, Windows, Sonos, smart TVs and more | Try it free | * | Family | NZ$29.99 per month, one month free for new subscribers. | Access to everything in the Individual P"
+appletv,us,monthly,14.99,USD,no_custom,0.85,n you purchase an Apple device and redeem the offer within 90 days. | 4 | Try 3 months free | 4 | New Subscriber | 1 week free | Get Apple TV for just 									$14.99 per month after a free 7-day trial. | 1 | And share Apple TV with your family. | 2 | Try 1 week free | 1 | Student Plan | Apple Music | and Apple TV | Students
+appletv,ca,monthly,14.99,CAD,no_custom,0.85,n you purchase an Apple device and redeem the offer within 90 days. | 3 | Try 3 months free | 3 | New Subscriber | 1 week free | Get Apple TV for just 									$14.99 per month after a free 7-day trial. | 1 | And share Apple TV with your family. | 2 | Try 1 week free | 1 | Student Plan | Apple Music | and Apple TV | Students
+appletv,mx,monthly,199.0,MXN,yes_law,0.85,canjear la oferta en un plazo de 90 días. | 3 | Pruébalo gratis durante 3 meses | 3 | Nuevas suscripciones | 1 semana gratis | Obtén Apple TV por sólo 									$199 al mes después de una prueba gratis de 7 días. | 1 | Y comparte Apple TV con tu familia. | 2 | Pruébalo gratis durante 1 semana | 1 | Plan para Estudiantes | A
+appletv,cl,monthly,6990.0,CLP,yes_law,0.85,canjear la oferta en un plazo de 90 días. | 3 | Pruébalo gratis durante 3 meses | 3 | Nuevas suscripciones | 1 semana gratis | Obtén Apple TV por sólo 									$6.990 al mes después de una prueba gratis de 7 días. | 1 | Y comparte Apple TV con tu familia. | 2 | Pruébalo gratis durante 1 semana | 1 | Plan para Estudiantes | A
+appletv,co,monthly,29900.0,COP,yes_law,0.85,canjear la oferta en un plazo de 90 días. | 1 | Pruébalo gratis durante 3 meses | 1 | Nuevas suscripciones | 1 semana gratis | Obtén Apple TV por sólo 									$29.900 al mes después de una prueba gratis de 7 días. | 2 | Y comparte Apple TV con tu familia. | 3 | Pruébalo gratis durante 1 semana | 2 | Plan para Estudiantes | A
+appletv,gb,monthly,9.99,GBP,yes_law,0.85,onths when you purchase an Apple device and redeem the offer within 90 days. | 1 | Try 3 months free | 1 | New Subscriber | 1 week free | Get Apple TV for just £9.99 per month after a free 7-day trial. | 2 | And share Apple TV with your family. | 3 | Try 1 week free | 2 | Student Plan | Apple Music | and Apple TV | Students
+appletv,de,monthly,9.99,EUR,yes_law,0.85,"ufst und das Angebot inner­halb von 90 Tagen einlöst. | 1 | 3 Monate kosten­los testen | 1 | Neue:r Abonnent:in | 1 Woche kosten­los | Hol dir Apple TV für nur 9,99 € pro Monat nach Ablauf des kosten­losen 7‑tägigen Probe­abos. | 2 | Und teile Apple TV mit deiner Familie. | 3 | 1 Woche kosten­los testen | 2 | Abo für Studie­"
+appletv,fr,monthly,9.99,EUR,yes_law,0.85,"ppa­reil Apple. À activer sous 90 jours | 1 | . | 3 mois d’essai gratuit | 1 | Nouveaux abonne­ments | 1 semaine gratuite | Profitez d’Apple TV pour seule­ment 9,99 € par mois après 7 jours d’essai gratuit | 2 | . Et partagez Apple TV avec votre famille | 3 | . | 1 semaine d’essai gratuit | 2 | Abonnement étudiant | Apple Mu"
+appletv,it,monthly,9.99,EUR,yes_law,0.85,"ti un dispositivo Apple e attivi l’offerta entro 90 giorni. | 1 | Prova gratis per 3 mesi | 1 | Nuovi abbonamenti | 1 settimana gratis | Goditi Apple TV a soli € 9,99 al mese dopo la prova gratuita di 7 giorni. | 2 | E condividi Apple TV con tutta la famiglia. | 3 | Prova gratis per 1 settimana | 2 | Piano Studenti | Apple M"
+appletv,nl,monthly,9.99,EUR,yes_law,0.85,"en Apple device koopt en de aanbieding binnen 90 dagen activeert. | 1 | Probeer 3 maanden gratis | 1 | Nieuwe abonnee | 1 week gratis | Kijk Apple TV voor maar € 9,99 per maand na de gratis proefperiode van 7 dagen. | 2 | En deel Apple TV met je gezin. | 3 | Probeer 1 week gratis | 2 | Studenten­abonnement | Apple Music | en"
+appletv,pl,monthly,34.99,PLN,yes_law,0.85," z 3-miesięcznego dostępu do Apple TV | 1 | . | Wypróbuj bezpłatnie przez | 3 miesiące | 1 | Nowa subskrypcja | 1 tydzień gratis | Apple TV za jedyne 										34,99 zł miesięcznie po bezpłatnym 7-dniowym okresie próbnym | 2 | . Podziel się Apple TV z rodziną | 3 | Wypróbuj bezpłatnie przez | 1 tydzień | 2 | Subskrypcja studen"
+appletv,ch,monthly,10.9,CHF,yes_law,0.85,ufst und das Angebot inner­halb von 90 Tagen einlöst. | 1 | 3 Monate kosten­los testen | 1 | Neue:r Abonnent:in | 1 Woche kosten­los | Hol dir Apple TV für nur CHF 10.90 pro Monat nach Ablauf des kosten­losen 7‑tägigen Probe­abos. | 2 | Und teile Apple TV mit deiner Familie. | 3 | 1 Woche kosten­los testen | 2 | Abo für Studie­
+appletv,hu,monthly,2790.0,HUF,yes_law,0.85,"ig automatikusan megújul. Az ajánlat korlátozottan, további | feltételekkel | érvényes. | A 7 napos ingyenes próbaidőszak csak új előfizetők számára érhető el. 2790 Ft havonta a próbaidőszak után. Az előfizetés a lemondásáig automatikusan megújul. Az ajánlat | feltételekkel | érvényes. | A Családi megosztás funkcióval működik"
+appletv,jp,monthly,1200.0,JPY,yes_law,0.85,"を購入した方 | 3か月間無料 | Apple製デバイスを購入すると、Apple TVのサブスクリプションが3か月分ついてきます。デバイスのアクティベーションから90日以内に登録してくださ﻿い﻿ | 1 | 。 | 3か月間無料で体験する | 1 | 新規登録後 | 7日間無料 | 7日間の無料トライアル終了後は | 1,200円/月 | 2 | 。 | サブスクリプションを家族で共有することもできま﻿す﻿ | 3 | 。 | 7日間無料で体験する | 2 | 学生プラン | Apple Musicと | Apple TV | 学生のみなさんはApple Musicが1か月間無料。Apple TVも楽しめま﻿す﻿ | 4 | 。 | 1か月間無"
+appletv,kr,monthly,6500.0,KRW,yes_law,0.85,"나의 멤버십으로 최대 6명과 함께. | 알뜰한 구독 방법. | Apple 기기 구입 | 3개월 무료. | Apple 기기를 구입하고 90일 내에 무료 혜택을 신청하면 Apple TV를 3개월 동안 무료로 즐길 수 있습니다. | 1 | 3개월 무료 체험하기 | 1 | 7일 무료 체험 | ₩6,500/월 | 멤버십에 가입하면 7일 무료 체험 이후 월 6,500원이라는 저렴한 가격에 이용할 수 있습니다. | 2 | Apple TV 멤버십은 가족과도 공유 가능합니다. | 3 | 1주일 무료 체험하기 | 2 | Apple One | 1개월 무료 체험 | Apple TV를 최대 3개의 다"
+appletv,id,monthly,99000.0,IDR,yes_law,0.85,"luarga Berbagi, satu langganan dapat digunakan hingga enam orang. | Berlangganan dan hemat. | Pelanggan Baru | Gratis 1 minggu | Dapatkan Apple TV hanya dengan Rp 99.000 per bulan setelah percobaan gratis selama 7 hari. | 1 | Dan bagikan Apple TV dengan keluarga Anda. | 2 | Coba gratis selama 1 minggu | 1 | Paket Pelajar | Appl"
+appletv,th,monthly,249.0,THB,yes_law,0.85, สติก | ก็ได้ | หนึ่งการสมัครสมาชิกใช้งานได้สูงสุด 6 คนด้วยการแชร์กันในครอบครัว | สมัครรับและประหยัด | สมาชิกใหม่ | ใช้ฟรี 1 สัปดาห์ | ใช้ Apple TV ในราคาเพียง ฿249 ต่อเดือน หลังหมดช่วง | ทดลองใช้ฟรี | 7 วัน | 1 | และแชร์ | Apple TV กับ | ครอบครัว | ของคุณ | ได้อีกด้วย | 2 | ลองใช้ฟรี 1 สัปดาห์ | 1 | แผนบริการแบบนักศึกษา |
+disney,us,premium,21.49,USD,no_custom,0.85,y+ (No Ads*) for the price of $21.49/month or $214.99/year Save over 16%** on Disney+ Premium (No Ads) with an annual plan 
+disney,ca,premium,16.99,CAD,no_stated,0.75,"Disney+, TSN Disney+, Crave, TSN Standard With Ads Standard Premium $16.99 / month $8.99 / month SELECT $15.99 / month SELECT SELECT S [promo price also shown]"
+disney,mx,premium,339.0,MXN,yes_law,0.75,Podrás modificarlo o cancelarlo cuando quieras. Más popular Premium Estándar Estándar con anuncios Seleccionar MXN 339 / mes (final) 1 Seleccionar MXN 259 / mes (final) 1 Selecci [promo price also shown]
+disney,br,premium,69.9,BRL,yes_stated,0.75,"e alterar ou cancelar seu plano quando quiser. Mais popular Premium Padrão Padrão com anúncios R$ 69,90 / mês (inclui impostos) 1 R$ 49,90 / mês (inclui impostos) "
+disney,co,premium,54900.0,COP,yes_law,0.75,Podrás modificarlo o cancelarlo cuando quieras. Más popular Premium Estándar Estándar con anuncios Seleccionar COP 54.900 / mes (final) 1 Seleccionar COP 36.900 / mes (final) 1 Sele [promo price also shown]
+disney,gb,premium,15.99,GBP,yes_law,0.75, can choose from three Disney+ plans in the United Kingdom: Premium (£15.99/month or £11.99/month with a 6-month saver plan or £159.90/ [promo price also shown]
+disney,de,premium,15.99,EUR,yes_stated,0.75," 2017 • Action und Abenteuer, Comedy, Fantasy Abo auswählen Premium Ab 11,99 €/Monat Spare 6 Monate lang 25 %, danach 15,99 €/Monat 1 Standard Ab 8,99 €/Monat Spare 6 Monate lang 18 %,  [promo price also shown]"
+disney,fr,premium,15.99,EUR,yes_law,0.75,"ey+ ? Vous pouvez choisir parmi trois abonnements Disney+ : Premium (15,99 €/mois ou 11,99 € /mois avec l'offre 6 mois ou 159,90 €/an) : [promo price also shown]"
+disney,nl,premium,15.99,EUR,yes_law,0.75,"kost Disney+? Je kunt kiezen uit drie Disney+-abonnementen: Premium (€ 15,99 per maand of € 11,99 per maand met de 6-maanden aanbieding  [promo price also shown]"
+disney,pl,premium,59.99,PLN,yes_law,0.75,"i przygoda, Komedia, Animacja, Science fiction Wybierz plan Premium Od 44,99 zł/mies. Zaoszczędź 25% przez 6 miesięcy; po tym okresie cena będzie wynosić 59,99 zł/mies. 1 Standard Od 28,99 zł/mies. Zaoszczędź 17% przez 6 m [promo price also shown]"
+disney,se,premium,179.0,SEK,yes_law,0.75,"ntik Välj ditt abonnemang Livesport ingår i alla abonnemang Premium Från 139 kr/månad Spara 22 % i sex månader, därefter 179 kr/månad 1 Standard Från 109 kr/månad Spara 15 % i sex månader [promo price also shown]"
+disney,ch,premium,23.4,CHF,yes_law,0.75,", Fantasy 2013 • Animation, Musicals, Fantasy Abo auswählen Premium Ab CHF 17.90/Monat Spare 6 Monate lang 23 %. Danach CHF 23.40/Monat 1 Standard Ab CHF 13.90/Monat Spare 6 Monate lang 17  [promo price also shown]"
+disney,ro,premium,59.99,RON,yes_law,0.75,"ițiste 2026 • Animație, Musicaluri Alege tipul de abonament Premium De la 44,99 lei/lună Economisește 25 % timp de 6 luni, apoi 59,99 lei/lună 1 Standard De la 28,99 lei/lună Economisește 17% timp  [promo price also shown]"
+disney,kr,premium,16500.0,KRW,yes_stated,0.75,"는 멤버십을 선택하세요. 멤버십은 언제든지 변경* 또는 취소** 할 수 있습니다. 디즈니+ 번들 할인 추천 디즈니+ 프리미엄 디즈니+ 스탠다드 디즈니+ 광고형 스탠다드 월 ₩16,500 월 ₩11,500 월 ₩7,000 디즈니+ 프리미엄 디즈니+ 스탠다드 디즈니+ 광고형 스탠다드 월 ₩16, [promo price also shown]"
+disney,id,premium,119000.0,IDR,yes_stated,0.75, seharga Rp65.000/bulan ATAU Rp450.000/tahun. Paket Disney+ Premium seharga Rp119.000/bulan ATAU Rp799.000/tahun. Hemat lebih dari 40%* dengan pa
+disney,sg,premium,22.98,SGD,yes_law,0.75,ls Disney+ Standard starting from S$18.98/month and Disney+ Premium starting from S$22.98/month. *Savings compared to 12 months of the monthly subscr
+disney,th,premium,289.0,THB,yes_law,0.75,"ย์พลัสมาตรฐานมีราคา ฿199/เดือน หรือ ฿1,590/ปี แผนดิสนีย์พลัสพรีเมียมมีราคา ฿289/เดือน หรือ ฿2,290/ปี คุณสามารถประหยัดได้มากกว่า 30%* เมื่อเ"
+disney,nz,premium,25.99,NZD,yes_law,0.75,026 Choose Your Plan Switch or cancel* anytime Best Quality Premium Standard Standard with Ads $25.99 / Month $18.99 / MONTH $9.99 / month Premium Standard Stand [promo price also shown]
+hbomax,mx,lowest_monthly,119.0,MXN,yes_law,0.6,enido | Ingresa | Suscríbete ahora | Suscríbete ahora | Los planes empiezan desde | $119.00/mes | Suscríbete | ELIGE EL MEJOR PLAN PARA TI | Anual en c
+hbomax,br,lowest_monthly,22.9,BRL,yes_law,0.6,"Max | Pular | Entrar | Assine agora | Assine agora | Planos a partir de | R$22,90/mês | Assine agora | ESCOLHA O MELHOR PLANO PARA VOCÊ | Anu"
+hbomax,ar,lowest_monthly,5390.0,ARS,unknown,0.6,enido | Ingresa | Suscríbete ahora | Suscríbete ahora | Los planes empiezan desde | $5.390/mes | Suscríbete | ELIGE EL MEJOR PLAN PARA TI | Anual en c
+hbomax,cl,lowest_monthly,5390.0,CLP,yes_law,0.6,enido | Ingresa | Suscríbete ahora | Suscríbete ahora | Los planes empiezan desde | $5.390/mes | Suscríbete | ELIGE EL MEJOR PLAN PARA TI | TNT Sports
+hbomax,co,lowest_monthly,18900.0,COP,yes_law,0.6,enido | Ingresa | Suscríbete ahora | Suscríbete ahora | Los planes empiezan desde | $18.900/mes | Suscríbete | ELIGE EL MEJOR PLAN PARA TI | Anual en c
+hbomax,de,lowest_monthly,5.99,EUR,yes_stated,0.6,"ife oder entscheide dich für das RTL+ und HBO Max Bundle. | Tarife ab | 5,99 € | /Monat | HOL DIR HBO MAX | Tarife ab | 11,99 € | /Monat |"
+hbomax,fr,lowest_monthly,6.99,EUR,yes_law,0.6," | Commencez à regarder dès maintenant. Abonnements HBO Max dès 6,99 € | /mois | 5 €/mois pour l'option Sport et tout le contenu E"
+hbomax,es,lowest_monthly,6.99,EUR,yes_law,0.6,"scríbete ya | Empieza a disfrutar con los planes de HBO Max desde solo 6,99 € | /mes | 5 €/mes por el complemento* Deportes | Suscríbete "
+hbomax,it,lowest_monthly,6.99,EUR,yes_law,0.6,"ti ora | Abbonati ora | Inizia a guardare HBO Max con piani a partire da 6,99 € | /mese | 3 €/mese per il Componente aggiuntivo per lo spor"
+hbomax,pl,lowest_monthly,29.99,PLN,yes_law,0.6," Wymagany również pakiet bazowy, w HBO Max dostępny w cenie od 29,99 zł/mies. Pakiety bazowy i dodatkowy Sport muszą być kupione u "
+paramount,us,lowest_monthly,8.99,USD,no_stated,0.6,ED | SIGN IN | GET STARTED | A MOUNTAIN OF ENTERTAINMENT™ | Plans start at $8.99/month | GET STARTED | GET PARAMOUNT+ PREMIUM! | Watch hit o
+paramount,ca,lowest_monthly,7.99,CAD,no_stated,0.6,IN | Sign Up for Paramount+ | A MOUNTAIN OF ENTERTAINMENT | Plans start from $7.99 CAD / Month + tax. | Cancel anytime. Terms apply. | Sign Up
+paramount,mx,lowest_monthly,149.0,MXN,no_stated,0.6,ETE A PARAMOUNT+ | UNA MONTAÑA DE ENTRETENIMIENTO. | Planes desde $149.00 MXN / Mes. | Cancela en cualquier momento. Se aplican térmi
+paramount,br,lowest_monthly,34.9,BRL,yes_law,0.6,"SSINE PARAMOUNT+ | UMA MONTANHA DE ENTRETENIMENTO. | Planos a partir de R$34,90 BRL / Mês. | Cancele a qualquer momento. Termos se aplicam."
+paramount,ar,lowest_monthly,5578.51,ARS,no_stated,0.6,"ETE A PARAMOUNT+ | UNA MONTAÑA DE ENTRETENIMIENTO. | Planes desde $5.578,51/Mes. | Precio sin impuestos y cargos del banco. | SUSCRÍBET"
+paramount,cl,lowest_monthly,5690.0,CLP,no_stated,0.6,ETE A PARAMOUNT+ | UNA MONTAÑA DE ENTRETENIMIENTO. | Planes desde $5.690 CLP / Mes. | Cancela en cualquier momento. Se aplican térmi
+paramount,co,lowest_monthly,23500.0,COP,no_stated,0.6,"ETE A PARAMOUNT+ | UNA MONTAÑA DE ENTRETENIMIENTO. | Planes desde $23.500,00 COP / Mes. | Cancela en cualquier momento. Se aplican térmi"
+paramount,de,lowest_monthly,5.99,EUR,yes_stated,0.6,"INALS & LIEBLINGSSERIEN FÜR DIE GANZE FAMILIE. | Abos schon ab €5,99 EUR / Monat (inkl. MwSt.). | Jederzeit kündbar. Es gelten d"
+paramount,fr,lowest_monthly,7.99,EUR,no_stated,0.6," PARAMOUNT+ | UNE MONTAGNE DE DIVERTISSEMENT | Abonnez-vous à partir de €7,99 EUR / Mois. | Résiliez à tout moment. Voir conditions génér"
+paramount,it,lowest_monthly,7.99,EUR,yes_law,0.6," PARAMOUNT+ | UNA MONTAGNA DI INTRATTENIMENTO | Abbonamento a partire da 7,99€ / Mese. | Disdici quando vuoi. Si applicano Termini e Condi"
+paramount,ch,lowest_monthly,7.9,CHF,yes_law,0.6,"INALS & LIEBLINGSSERIEN FÜR DIE GANZE FAMILIE. | Abos schon ab ₣7,90 CHF / Monat. | Jederzeit kündbar. Es gelten die AGB. | Neu bei "
+paramount,au,lowest_monthly,7.99,AUD,no_stated,0.6,N | Sign Up for Paramount+ | A MOUNTAIN OF ENTERTAINMENT. | Plans start from $7.99 AUD / Month. | Cancel anytime. Terms apply. | New to Paramo
+youtubetv,us,base,89.99,USD,no_custom,0.95,"users pay $74.99/mo for 4 months of the main YouTube TV plan (save $60), then $89.99/mo thereafter. Ends 2/28/27. New users onl"
+hulu,us,live_tv_with_ads,99.99,USD,no_stated,0.8,"FL, and more. | START YOUR FREE TRIAL | Hulu (With Ads) + Live TV plan $99.99/mo. after 3-day free trial (if any) unl"

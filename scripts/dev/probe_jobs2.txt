@@ -1,0 +1,7 @@
+hbomax https://www.hbomax.com/pl/pl pl
+hbomax https://www.hbomax.com/br/pt br
+hbomax https://www.hbomax.com/gb/en gb
+ytpremium https://www.youtube.com/premium?gl=IN&hl=en in
+appletv https://www.apple.com/in/apple-tv/ in
+paramount https://www.paramountplus.com/au/ au
+primevideo https://www.primevideo.com/region/eu/offers/nonprimehomepage de

@@ -3126,7 +3126,6 @@ spotify:student,,us,United States,2026-06-30,wayback,6.99,USD,no_custom,0,0.85,2
 spotify:student,,us,United States,2026-09-30,wayback,6.99,USD,no_custom,0,0.85,20260930162417,https://www.spotify.com/us/premium/,data\raw\wayback\20260930\web.archive.org_xx_36310568e8b8b130.html.gz
 spotify:student,,us,United States,2026-12-04,wayback,6.99,USD,no_custom,0,0.85,20261204191554,https://www.spotify.com/us/premium/,data\raw\wayback\20261204\web.archive.org_xx_2fd52175e1178ea2.html.gz
 spotify:student,,us,United States,2026-12-05,live,6.99,USD,no_custom,0,0.95,,https://www.spotify.com/us/premium/,data\raw\live\2026-12-05\www.spotify.com_us_5d49d1e131220380.html.gz
-tidal:family,,au,Australia,2026-12-05,live,11.99,AUD,yes_law,0,0.9,,https://tidal.com/pricing,data\raw\live\2026-12-05\tidal.com_au_cb3314cbc909b431.html.gz
 tidal:family,,br,Brazil,2026-12-05,live,40.9,BRL,yes_law,0,0.9,,https://tidal.com/pricing,data\raw\live\2026-12-05\tidal.com_br_223b158ac9bfa1c1.html.gz
 tidal:family,,de,Germany,2026-12-05,live,21.99,EUR,yes_law,0,0.9,,https://tidal.com/pricing,data\raw\live\2026-12-05\tidal.com_de_a5381cfc532149d1.html.gz
 tidal:family,,es,Spain,2026-12-05,live,19.99,EUR,no_stated,0,0.9,,https://tidal.com/pricing,data\raw\live\2026-12-05\tidal.com_es_a64b30584ee4a1b6.html.gz
@@ -3135,7 +3134,6 @@ tidal:family,,gb,United Kingdom,2026-12-05,live,21.99,GBP,yes_law,0,0.9,,https:/
 tidal:family,,it,Italy,2026-12-05,live,19.99,EUR,yes_law,0,0.9,,https://tidal.com/pricing,data\raw\live\2026-12-05\tidal.com_it_cd8819037ea52161.html.gz
 tidal:family,,pl,Poland,2026-12-05,live,45.99,PLN,yes_law,0,0.9,,https://tidal.com/pricing,data\raw\live\2026-12-05\tidal.com_pl_1a100234ca83be87.html.gz
 tidal:family,,us,United States,2026-12-05,live,19.99,USD,no_stated,0,0.9,,https://tidal.com/pricing,data\raw\live\2026-12-05\tidal.com_us_fd6beeaf84d4fd9c.html.gz
-tidal:individual,TIDAL Individual,au,Australia,2026-12-05,live,6.99,AUD,yes_law,0,0.9,,https://tidal.com/pricing,data\raw\live\2026-12-05\tidal.com_au_cb3314cbc909b431.html.gz
 tidal:individual,TIDAL Individual,br,Brazil,2026-12-05,live,23.9,BRL,yes_law,0,0.9,,https://tidal.com/pricing,data\raw\live\2026-12-05\tidal.com_br_223b158ac9bfa1c1.html.gz
 tidal:individual,TIDAL Individual,de,Germany,2026-12-05,live,12.99,EUR,yes_law,0,0.9,,https://tidal.com/pricing,data\raw\live\2026-12-05\tidal.com_de_a5381cfc532149d1.html.gz
 tidal:individual,TIDAL Individual,es,Spain,2026-12-05,live,11.99,EUR,no_stated,0,0.9,,https://tidal.com/pricing,data\raw\live\2026-12-05\tidal.com_es_a64b30584ee4a1b6.html.gz

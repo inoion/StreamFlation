@@ -4,39 +4,39 @@
 
 | plan | country | stored | re-fetched | result |
 |---|---|---|---|---|
-| deezer:student | cl | 2,300.00 CLP | 2,300.00 | match |
-| netflix:standard | kr | 13,500.00 KRW | 13,500.00 | match |
-| netflix:premium | br | 71.90 BRL | 71.90 | match |
-| netflix:standard | il | 54.90 ILS | 54.90 | match |
-| crunchyroll:fan | nl | 7.99 EUR | 7.99 | match (re-checked with render_js; the first re-fetch was sent without it, a bug in this check, now fixed) |
-| netflix:premium | nz | 33.99 NZD | 33.99 | match |
-| ytpremium:family | ch | 33.90 CHF | 33.90 | match |
-| ytpremium:family | cl | 11,000.00 CLP | 11,000.00 | match |
-| appletv:monthly | fr | 9.99 EUR | 9.99 | match |
-| spotify:family | fr | 21.24 EUR | 21.24 | match |
+| spotify:student | ch | 8.95 CHF | 8.95 | match |
+| netflix:premium | ca | 23.99 CAD | 23.99 | match |
+| crunchyroll:fan | br | 19.90 BRL | 19.90 | match |
+| netflix:standard | co | 32,900.00 COP | 32,900.00 | match |
+| hbomax:lowest_monthly | co | 18,900.00 COP | 18,900.00 | match |
+| netflix:standard_ads | fr | 7.99 EUR | 7.99 | match |
+| applemusic:individual | pl | 26.99 PLN | 26.99 | match |
+| tidal:individual | es | 11.99 EUR | 11.99 | match |
+| ytpremium:premium_lite | nz | 13.99 NZD | 13.99 | match |
+| netflix:mobile | th | 99.00 THB | 99.00 | match |
 
-**10/10 matched** (after the re-check above). A 'geo/parse miss' means the proxy exit served another country's page this time; the stored value is not affected.
+**10/10 matched.** A 'geo/parse miss' means the proxy exit served another country's page this time; the stored value is not affected.
 
 ## 2. Re-parse 10 random saved raw pages
 
 | plan | country | stored | re-parsed | result |
 |---|---|---|---|---|
-| crunchyroll:mega_fan | th | 119.00 THB | 119.0 | match |
-| disney:premium | ca | 16.99 CAD | 16.99 | match |
-| spotify:student | br | 12.90 BRL | 12.9 | match |
-| ytpremium:premium_lite | ch | 10.90 CHF | 10.9 | match |
-| applemusic:individual | se | 119.00 SEK | 119.0 | match |
-| deezer:family | ch | 22.95 CHF | 22.95 | match |
-| deezer:family | es | 19.99 EUR | 19.99 | match |
-| ytpremium:individual | es | 15.99 EUR | 15.99 | match |
-| netflix:basic | sg | 15.98 SGD | 15.98 | match |
-| crunchyroll:fan_annual | in | 469.00 INR | 469.0 | match |
+| deezer:family | br | 39.90 BRL | 39.9 | match |
+| netflix:premium | pl | 75.00 PLN | 75.0 | match |
+| applemusic:student | se | 69.00 SEK | 69.0 | match |
+| ytpremium:student | hu | 1,690.00 HUF | 1690.0 | match |
+| ytpremium:individual | us | 15.99 USD | 15.99 | match |
+| spotify:individual | kr | 11,990.00 KRW | 11990.0 | match |
+| applemusic:individual | co | 18,500.00 COP | 18500.0 | match |
+| netflix:premium | br | 71.90 BRL | 71.9 | match |
+| paramount:lowest_monthly | co | 23,500.00 COP | 23500.0 | match |
+| spotify:family | hu | 3,690.00 HUF | 3690.0 | match |
 
 **10/10 matched.**
 
 ## 3. Currency = local currency on every live row
 
-542/542 rows OK.
+538/538 rows OK.
 
 ## 4. Dropped service x country pairs (live)
 
@@ -70,7 +70,9 @@
 | deezer | nz | no_local_currency_price |
 | deezer | ro | no_local_currency_price |
 | deezer | th | no_local_currency_price |
+| disney | ar | no_premium_monthly_price_in_html (JS-rendered or plan absent) |
 | disney | au | no_premium_monthly_price_in_html (JS-rendered or plan absent) |
+| disney | cl | no_premium_monthly_price_in_html (JS-rendered or plan absent) |
 | disney | es | no_premium_monthly_price_in_html (JS-rendered or plan absent) |
 | disney | hu | no_premium_monthly_price_in_html (JS-rendered or plan absent) |
 | disney | il | no_premium_monthly_price_in_html (JS-rendered or plan absent) |
@@ -112,6 +114,7 @@
 | spotify | il | no_local_currency_plan |
 | spotify | sg | no_local_currency_plan |
 | tidal | ar | fetch_failed_or_not_fetched |
+| tidal | au | ambiguous_dollar_sign: bare $ without a local marker |
 | tidal | ca | no_local_currency_price |
 | tidal | ch | fetch_failed_or_not_fetched |
 | tidal | cl | fetch_failed_or_not_fetched |

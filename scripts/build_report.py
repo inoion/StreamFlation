@@ -16,7 +16,7 @@ spread = pd.read_csv(f"{OUT}/spread_by_plan.csv")
 plans = (league.groupby(["plan_id", "plan_title"]).size().reset_index(name="n")
          .sort_values("n", ascending=False))
 # Rises that need a manual check before publication (archived base may be a promo or another tier).
-CHECK = set()  # all previously flagged rises were checked by hand on 2026-12-05 (see draft_headlines.md)
+CHECK = set()  # all previously flagged rises were checked by hand on 2026-12-05 (see marketing/draft_headlines.md)
 
 LIVE = str(league.get("observed_date", pd.Series(dtype=str)).max()) if "observed_date" in league else None
 if not LIVE or LIVE == "nan":
